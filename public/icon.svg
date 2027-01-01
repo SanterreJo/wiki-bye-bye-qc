@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="qcBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0047BA"/>
+      <stop offset="100%" stop-color="#003087"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#qcBg)"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+  <!-- Open book base -->
+  <path d="M14 45 C20 42, 27 42, 32 46 C37 42, 44 42, 50 45 L50 51 C44 48, 37 48, 32 52 C27 48, 20 48, 14 51 Z" fill="#FFFFFF" opacity="0.95"/>
+  <!-- Stylized Fleur-de-lis -->
+  <path d="M32 11 C28 18, 28 26, 30 33 L27 33 C25 25, 19 21, 15 24 C12 26, 13 31, 18 33 C21 34, 24 34, 27 35 L27 38 L22 38 L22 40 L42 40 L42 38 L37 38 L37 35 C40 34, 43 34, 46 33 C51 31, 52 26, 49 24 C45 21, 39 25, 37 33 L34 33 C36 26, 36 18, 32 11 Z" fill="#FFFFFF"/>
+  <!-- Midnight star accent -->
+  <path d="M51 12 L52.3 15.2 L55.5 16.5 L52.3 17.8 L51 21 L49.7 17.8 L46.5 16.5 L49.7 15.2 Z" fill="#F5B841"/>
+</svg>

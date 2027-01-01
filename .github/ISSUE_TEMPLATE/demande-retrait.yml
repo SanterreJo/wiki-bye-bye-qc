@@ -1,0 +1,29 @@
+name: Demande de retrait ou de correction
+description: Signaler un enjeu de vie privée, de droit d’auteur ou une erreur factuelle à corriger rapidement
+labels: ['retrait-correction']
+body:
+  - type: dropdown
+    id: motif
+    attributes:
+      label: Motif de la demande
+      options:
+        - Erreur factuelle ou formulation inexacte
+        - Vie privée / renseignement personnel
+        - Droit d’auteur ou marque de commerce
+        - Autre demande légale ou éditoriale
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page ou sketch concerné
+      placeholder: ex. URL de la fiche ou nom du sketch
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Détails de la demande
+      description: Indiquez le passage concerné et la correction ou le retrait demandé.
+    validations:
+      required: true

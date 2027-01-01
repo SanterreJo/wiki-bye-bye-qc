@@ -1,0 +1,25 @@
+name: Proposer une référence ou une correction
+description: Signaler une erreur, ajouter un lien externe ou proposer une fiche de sketch
+labels: ['référence']
+body:
+  - type: input
+    id: edition
+    attributes:
+      label: Édition du Bye Bye
+      placeholder: ex. Bye Bye 2026
+    validations:
+      required: true
+  - type: input
+    id: sketch
+    attributes:
+      label: Sketch concerné
+      placeholder: ex. La série Antigagne
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Référence ou correction
+      description: Indiquez le repère temporel (si connu), le contexte et le ou les liens externes (Wikipédia, article de presse, site officiel).
+    validations:
+      required: true

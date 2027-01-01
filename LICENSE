@@ -1,0 +1,44 @@
+# Licences
+
+Ce dépôt utilise une double licence :
+
+## 1. Code source (`src/`, `scripts/`, configuration) — Licence MIT
+
+Copyright (c) 2026–2027 Wiki Bye Bye contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## 2. Contenu éditorial (`data/`) — CC BY-SA 4.0
+
+Les fiches d’éditions, résumés et descriptions originales dans le dossier `data/` sont publiés
+sous licence **Creative Commons Attribution - Partage dans les Mêmes Conditions 4.0
+International (CC BY-SA 4.0)** :
+
+https://creativecommons.org/licenses/by-sa/4.0/deed.fr
+
+## 3. Citations, marques et contenus de tiers (exclus de CC BY-SA 4.0)
+
+Wiki Bye Bye est un projet documentaire indépendant et non commercial, non affilié à
+ICI Radio-Canada Télé ni aux producteurs de l’émission *Bye Bye*.
+
+Les courtes citations de dialogues, de paroles ou d’extraits de presse reproduites dans `data/`
+(blocs de citation `>` et extraits entre guillemets), ainsi que les noms, titres d’émissions
+et marques de tiers mentionnés, demeurent la propriété exclusive de leurs titulaires de droits
+respectifs. Ils ne sont pas couverts par la licence CC BY-SA 4.0 et sont cités strictement
+à des fins d’information, d’analyse et de critique, avec attribution et renvoi vers les sources.

@@ -1,0 +1,45 @@
+name: CI — Validation et build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run validate:data
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+      - name: Vérifier les liens des fichiers Markdown modifiés dans la PR
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          mapfile -t CHANGED < <(git diff --name-only --diff-filter=AM "origin/${BASE_REF}...HEAD" -- 'data/*/*.md')
+          if [ "${#CHANGED[@]}" -gt 0 ]; then
+            node scripts/check-links.mjs --max-urls 100 --files "${CHANGED[@]}"
+            node scripts/pr-summary.mjs "${CHANGED[@]}" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Aucun fichier de données modifié."
+          fi
+      - name: Exporter l’artefact de prévisualisation
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-preview-pr-${{ github.event.pull_request.number }}
+          path: dist
+          retention-days: 7
