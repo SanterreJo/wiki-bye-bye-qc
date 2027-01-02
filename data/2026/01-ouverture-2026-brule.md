@@ -12,7 +12,7 @@ infobox:
 cast:
   - actor: Pierre-Yves Roy-Desmarais
     actorUrl: https://fr.wikipedia.org/wiki/Pierre-Yves_Roy-Desmarais
-    role: Chanteur inspiré de Bad Bunny
+    role: Chanteur inspiré de Bad Bunny, le boomer dans le fauteuil et Charles Milliard
 ---
 
 Numéro d’ouverture musical interprété par Pierre-Yves Roy-Desmarais sur le modèle du spectacle de la mi-temps du Super Bowl LX de Bad Bunny. La chanson survole l’année 2026 : centres de données, intelligence artificielle, Céline Dion à Paris, défaite de la CAQ, Charles Milliard, Angine de Poitrine et serment au roi Charles III.
@@ -20,7 +20,7 @@ Numéro d’ouverture musical interprété par Pierre-Yves Roy-Desmarais sur le 
 ## 00:02 — Spectacle de la mi-temps du Super Bowl LX par Bad Bunny
 *Domaine : Cinéma & Musique*
 
-L’ensemble de la direction artistique pastiche le spectacle de la mi-temps du Super Bowl LX présenté par l’artiste portoricain Bad Bunny le 8 février 2026 au Levi’s Stadium de Santa Clara : costume entièrement blanc, ballon de football en main, traversée d’un champ agricole dans un stade (la canne à sucre portoricaine devenant un champ de blé d’Inde), réplique de « La Casita » rose surmontée des enseignes lumineuses « BYE BYE » et « 2026 », camionnette blanche, plan aérien sur fond rose, chute à travers le plafond jusque sur un divan (01:13) et finale entourée de drapeaux.
+L’ensemble de la direction artistique pastiche le spectacle de la mi-temps du Super Bowl LX présenté par l’artiste portoricain Bad Bunny le 8 février 2026 au Levi’s Stadium de Santa Clara : costume entièrement blanc, ballon de football en main, traversée d’un champ agricole dans un stade (la canne à sucre portoricaine devenant un champ de blé d’Inde), réplique de « La Casita » rose devant l’écran géant lumineux des gradins affichant « BYE BYE » et « 2026 », camionnette noire et blanche, plan aérien sur fond rose, chute à travers le plafond jusque sur un divan (01:13) et finale entourée de drapeaux.
 
 > Hé, 2026, tu m’as brûlé, hé
 

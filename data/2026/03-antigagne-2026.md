@@ -47,7 +47,7 @@ Parodie directe de la série quotidienne policière Antigang (créée par Luc Di
 ## 00:15 — Scandales au SPVM en 2026 (PDQ 39, PDQ 21 et destruction de preuve)
 *Domaine : Société & Actualité*
 
-Condense plusieurs affaires médiatisées ayant visé le Service de police de la Ville de Montréal (SPVM) en 2026 et mené au congédiement administratif de sept policiers à l’automne 2026 sous le directeur Fady Dagher : allégations de propos et gestes racistes au poste de quartier 39 à Montréal-Nord (dont des mèches de cheveux et tresses conservées comme trophées, évoquées par « scalpé des citoyens »), suppression d’une preuve vidéo d’un collègue jugé trop violent (01:19) et patrouilleur du poste de quartier 21 filmé en train d’uriner sur le matelas d’une personne en situation d’itinérance (00:22 et 02:00).
+Condense plusieurs affaires médiatisées ayant visé le Service de police de la Ville de Montréal (SPVM) en 2026 et mené au congédiement administratif de sept policiers à l’automne 2026 sous le directeur Fady Dagher : allégations de propos et gestes racistes au poste de quartier 39 à Montréal-Nord (dont des mèches de cheveux et tresses conservées comme trophées, évoquées par « scalpé des citoyens »), suppression d’une preuve vidéo d’un ami qui se trouvait trop violent (01:20) et patrouilleur du poste de quartier 21 filmé en train d’uriner sur le matelas d’une personne en situation d’itinérance (00:22 et 02:00).
 
 > Il y a des policiers du SPVM qui sont accusés d’avoir tenu des propos racistes, d’avoir scalpé des citoyens, d’avoir détruit de la preuve, puis d’avoir uriné sur le matelas d’un sans-abri.
 
@@ -79,14 +79,14 @@ Fait référence à l’événement dramatique qui clôt la première saison d�
 
 Parodie méta des conventions d’écriture et de réalisation des quotidiennes policières québécoises : dialogues d’exposition débités en marchant dans des couloirs avec une suite de noms de famille (« Charest, Renaud, Girard, Quesnel, Larose, Pouliot »), interrogatoires étirés sur un épisode, appels téléphoniques coupés par « Je te rappelle » (01:29) et recherches de renseignements expédiées (01:35, avec clins d’œil au 811 et à 1-800-GOT-JUNK).
 
-> Bien non, on fait juste marcher dans des couloirs puis dire des noms de famille.
+> Mais non, on fait juste marcher dans des couloirs puis dire des noms de famille.
 
 - [Wikipédia — Antigang (série télévisée)](https://fr.wikipedia.org/wiki/Antigang_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e))
 
 ## 01:44 — Personnage de Fanny Boutin et son rôle de détente comique
 *Domaine : Télé québécoise*
 
-Parodie Fanny Boutin (jouée par Léane Labrèche-Dor dans Antigang), conjointe du chef motard Denys Marchand (Sébastien Ricard), présentée ici en perruque blonde et haut imprimé léopard par Pierre-Yves Roy-Desmarais. Ses chutes répétées (01:56 et 02:47) et sa réplique « Avez-vous dit “shooters” ? » (02:45) parodient sa fonction de personnage comique servant à relâcher la tension dramatique.
+Parodie Fanny Boutin (jouée par Léane Labrèche-Dor dans Antigang), conjointe du chef motard Denys Marchand (Sébastien Ricard), présentée ici en perruque blonde et cardigan imprimé léopard par Pierre-Yves Roy-Desmarais. Ses chutes répétées (01:56 et 02:47) et sa réplique « Avez-vous dit “shooters” ? » (02:45) parodient sa fonction de personnage comique servant à relâcher la tension dramatique.
 
 > Pas Fanny Boutin, la femme cocue de Denys Marchand! […] T’es juste un personnage comique qui sert à enlever la tension.
 
@@ -95,7 +95,7 @@ Parodie Fanny Boutin (jouée par Léane Labrèche-Dor dans Antigang), conjointe 
 ## 02:09 — Départ de Pier-Luc Funk de la LNI et série documentaire « La dernière saison »
 *Domaine : Télé québécoise*
 
-Au moment de poursuivre un suspect sans voiture, Pier-Luc Funk (qui joue JF / Patrice Robitaille) apparaît en chandail vert numéro 7 de la Ligue nationale d’improvisation (LNI) floqué « P.-L. FUNK » et mime une conduite automobile. Virginie Fortin brise le quatrième mur pour lui rappeler qu’il a quitté la LNI (dernier match disputé le 11 mai 2026 au MTELUS) et qu’une série documentaire consacrée à son départ, La dernière saison, a été mise en ligne le 8 octobre 2026 sur ICI TOU.TV EXTRA.
+Au moment de poursuivre un suspect sans voiture, Pier-Luc Funk (qui joue JF / Patrice Robitaille) apparaît à 02:15 en chandail vert numéro 7 de la Ligue nationale d’improvisation (LNI) floqué « P.-L. FUNK » et mime une conduite automobile. Virginie Fortin brise le quatrième mur pour lui rappeler qu’il a quitté la LNI (dernier match disputé le 11 mai 2026 au MTELUS) et qu’une série documentaire consacrée à son départ, La dernière saison, a été mise en ligne le 8 octobre 2026 sur ICI TOU.TV EXTRA.
 
 > — Pier-Luc, c’est fini, l’impro là. T’as quitté la LNI. T’as fait un documentaire là-dessus, tout le monde le sait. — […] Je fais juste Patrice Robitaille, OK.
 

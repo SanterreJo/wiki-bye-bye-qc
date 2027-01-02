@@ -26,7 +26,7 @@ Parodie des publicités télé et web de la marque montréalaise de sous-vêteme
 ## 00:00 — Publicités de la marque montréalaise Manmade et ses quatre cofondateurs
 *Domaine : Pub & Mème*
 
-Reprise fidèle des publicités télévisées et web de Manmade, entreprise fondée à Montréal par quatre amis d’enfance (Anthony Ciavirella, Roberto « Berto » Rebelo, Robert Marzin et Philip Santagata). Les bandeaux inférieurs affichent « ROBERT », « ANTHONY » et « BERTO, CO-FONDATEUR DE MANEMADE » dans un décor d’entrepôt garni de boîtes et de mannequins, avec casquettes noires, t-shirts unis, logo parodié en « (_*_) MANEMADE » et français teinté d’accent anglophone et de tournures familières (« se dépogner le poche », « c’est pourquoi faire »).
+Reprise fidèle des publicités télévisées et web de Manmade, entreprise fondée à Montréal par quatre amis d’enfance (Anthony Ciavirella, Roberto « Berto » Rebelo, Robert Marzin et Philip Santagata). Les bandeaux inférieurs affichent successivement « ROBERT », « ANTHONY » et « BERTO », chacun accompagné de la mention « CO-FONDATEUR DE MANEMADE », dans un décor d’entrepôt garni de boîtes et de mannequins, avec casquettes noires, t-shirts unis, logo parodié en « (_*_) MANEMADE » et français teinté d’accent anglophone et de tournures familières (« se dépogner le poche », « c’est pourquoi faire »).
 
 > Nous sommes quatre amis canadiens beaucoup trop à l’aise de parler de ses testicules entre « boys ».
 

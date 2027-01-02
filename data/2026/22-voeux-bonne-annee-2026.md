@@ -41,6 +41,10 @@ cast:
   - actor: Joshua Kutryk
     role: Lui-même, en direct de la Station spatiale internationale
     cameo: true
+  - actor: 2Frères
+    actorUrl: https://fr.wikipedia.org/wiki/2Fr%C3%A8res
+    role: Trame musicale (chanson)
+    cameo: true
 ---
 
 Montage traditionnel des vœux de minuit réunissant la distribution, les invités de l’édition et des vidéos du public, jusqu’à l’astronaute Joshua Kutryk à bord de la Station spatiale internationale.
@@ -58,7 +62,7 @@ Après l’ouverture par la troupe de *Bellefleur* (00:00), Paul St-Pierre Plamo
 ## 00:05 — Lane Hutson et Ivan Demidov (« C’est "le bon" année! »)
 *Domaine : Sport*
 
-Dans la rafale de vœux prononcés par les personnages du [[bye-bye-2026|Bye Bye 2026]], Pier-Luc Funk (Lane Hutson) et Pierre-Yves Roy-Desmarais (Ivan Demidov) apparaissent dans le vestiaire du Canadien de Montréal — reprise du sketch sur leurs publicités québécoises — et lancent en chœur « C’est “le bon” année! » dans un français hésitant.
+Dans la rafale de vœux prononcés par les personnages du [[bye-bye-2026|Bye Bye 2026]], Pier-Luc Funk (Lane Hutson) et Pierre-Yves Roy-Desmarais (Ivan Demidov) apparaissent dans le vestiaire du Canadien de Montréal — reprise du sketch sur leurs publicités québécoises — et lancent en chœur « C’est “le bon” année! » dans un français hésitant, juste avant le caméo de Marc Labrèche en Céline Dion (00:07 : « B-b-b-b-bonne année! »).
 
 > C’est « le bon » année!
 
@@ -76,10 +80,10 @@ Premier extrait citoyen/institutionnel de la séquence, filmé depuis la coupole
 - [Wikipédia — Station spatiale internationale](https://fr.wikipedia.org/wiki/Station_spatiale_internationale)
 - [Agence spatiale canadienne — CSA astronaut Joshua Kutryk launches to the International Space Station](https://www.asc-csa.gc.ca/eng/news/articles/2026/2026-10-01-csa-astronaut-joshua-kutryk-launches-to-the-international-space-station.asp) · 1er octobre 2026
 
-## 00:24 — Communautés francophones canadiennes et vœux depuis l’étranger (dont l’Ukraine)
+## 00:12 — Communautés francophones canadiennes et vœux depuis l’étranger (dont l’Ukraine)
 *Domaine : Société & Actualité*
 
-Le montage enchaîne des groupes de la francophonie canadienne (Canmore, Banff, Penetanguishene, Nanaimo, Barachois avec le drapeau acadien, Saint-Boniface, Kelowna, Kuujjuaq) ainsi que des voyageurs et groupes à l’étranger (Australie, Alpes françaises, Madère, Écosse, Maroc, Gizeh en Égypte, Malaisie, Tokyo en japonais, Ukraine avec une banderole « 2027 », Tchad, Suisse).
+Dès 00:12 (Kuujjuaq) puis tout au long du montage, la séquence enchaîne des groupes de la francophonie canadienne (Canmore à 00:24, Banff, Penetanguishene, Nanaimo, Barachois avec le drapeau acadien, Saint-Boniface, Kelowna, Kuujjuaq) ainsi que des voyageurs et groupes à l’étranger (Australie, Alpes françaises, Madère, Écosse, Maroc, Gizeh en Égypte, Malaisie à 00:52, Tokyo en japonais, Ukraine avec une banderole « 2027 », Tchad, Suisse).
 
 > À Canmore, dans les Rocheuses canadiennes. […] De la part de tous les Franco-Albertains et Franco-Albertaines à l’aventure.
 
@@ -106,7 +110,7 @@ L’extrait identifié « LETTONIE » montre des militaires canadiens devant des
 ## 01:41 — École de technologie supérieure (ÉTS) et milieu scolaire québécois
 *Domaine : Société & Actualité*
 
-La section consacrée à l’éducation présente des élèves et membres du personnel scolaire de Tadoussac (École Saint-Joseph), de Saguenay (École polyvalente Arvida), de Sorel-Tracy, de Saint-Liboire, de Sainte-Catherine, des élèves en francisation et des étudiants de l’École de technologie supérieure (ÉTS) de Montréal posant autour d’une embarcation d’un club étudiant.
+La section consacrée à l’éducation (amorcée dès 01:09) présente des élèves et membres du personnel scolaire de Tadoussac (École Saint-Joseph), de Saguenay (École polyvalente Arvida), de Sorel-Tracy, de Saint-Liboire, de Sainte-Catherine, des élèves en francisation (01:43) et des étudiants de l’École de technologie supérieure (ÉTS) de Montréal (01:41) posant autour de prototypes étudiants (dont le sous-marin à propulsion humaine OMER).
 
 > De l’École de technologie supérieure.
 
@@ -131,7 +135,7 @@ Un plan identifié « MONTRÉAL » présente sur scène une troupe en costumes d
 ## 02:42 — Chouette à voir! (UQROP) à Saint-Jude
 *Domaine : Société & Actualité*
 
-Pour la réplique « Une chouette année! », le plan filmé à Saint-Jude montre l’équipe du centre d’interprétation et de réhabilitation des oiseaux de proie Chouette à voir! (géré par l’UQROP) tenant un rapace nocturne au poing.
+Pour la réplique « Une chouette année! », le plan filmé à Saint-Jude montre l’équipe du centre d’interprétation et de réhabilitation des oiseaux de proie Chouette à voir! (géré par l’UQROP), dont trois membres tiennent chacun un rapace nocturne au poing.
 
 > Une chouette année!
 

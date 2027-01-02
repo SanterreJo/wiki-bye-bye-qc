@@ -56,7 +56,7 @@ La séquence au Beachclub de Pointe-Calumet, propriété d’Olivier Primeau dep
 ## 00:41 — Les critiques de poutines dans les cantines du Québec
 *Domaine : Culture pop & Web*
 
-Filmé au format vertical devant la cantine fictive « Casse-Croûte La Vieille Relish sur la 930 à Candiac » avec le propriétaire « Ti-Gilles » à la fenêtre, Olivier Primeau vante l’achalandage attribué à sa visite avant d’attribuer une note décimale (« 9, 9.10 »). La séquence parodie ses capsules vidéo de notation de poutines dans les cantines québécoises.
+Filmé au format vertical devant la cantine fictive « Casse-Croûte La Vieille Relish » (située « sur la 930 à Candiac » selon le dialogue) avec le propriétaire « Ti-Gilles » à la fenêtre, Olivier Primeau vante l’achalandage attribué à sa visite avant d’attribuer une note décimale (« 9, 9.10 »). La séquence parodie ses capsules vidéo de notation de poutines dans les cantines québécoises.
 
 > Salut gang. Oli Primeau en direct de la cantine La Vieille Relish sur la 930 à Candiac. […] Ça va être une grosse note. 9, 9.10.
 

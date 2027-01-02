@@ -29,7 +29,7 @@ Fausse bande-annonce d’horreur inspirée du film *Obsession* mettant en scène
 
 Reprend plan par plan la prémisse et le montage de la bande-annonce du film d’horreur psychologique Obsession de Curry Barker (présenté au TIFF 2025 et sorti au cinéma au printemps 2026) : retour de rendez-vous en voiture, bris d’un objet à vœu en bois (« One Wish Willow »), carton-titre « OBSESSION » complété en « OBSESSION RÉFÉRENDAIRE », obsession nocturne de la partenaire et appel téléphonique cherchant à annuler le souhait par un contre-vœu.
 
-> — Voici « Obsession... référendaire ». […] — Je souhaite qu’elle veuille un référendum plus que tout au monde.
+> — Voici « Obsession... référendaire ». — Je souhaite qu’elle veuille un référendum plus que tout au monde.
 
 - [Wikipédia — Obsession (film, 2025)](https://fr.wikipedia.org/wiki/Obsession_(film,_2025))
 - [Horreur Québec — Le souhait tourne au cauchemar dans Obsession (bande-annonce)](https://horreur.quebec/le-souhait-tourne-au-cauchemar-dans-obsession-bande-annonce/) · 2026
@@ -57,7 +57,7 @@ Renvoie au Livre bleu publié par le Parti québécois en 2025–2026 pour déta
 ## 00:40 — Sacrifice d’un castor et clins d’œil visuels identitaires (t-shirt « GREN-OUI-LLE »)
 *Domaine : Politique*
 
-La cavalière dispose un castor (symbole officiel du Canada) au centre d’un autel de chandelles entouré de drapeaux fleurdelisés et d’une plaque d’immatriculation du Québec. Plus loin dans la scène de la chambre (01:07), un drapeau québécois flotte devant un ventilateur et le personnage de Paul St-Pierre Plamondon porte un t-shirt blanc où les lettres « OUI » sont imprimées en bleu à l’intérieur du mot « GRENOUILLE » (« GREN-OUI-LLE »).
+La cavalière dispose un castor (symbole officiel du Canada) au centre d’un autel de chandelles entouré de drapeaux fleurdelisés et d’une plaque d’immatriculation du Québec. Plus loin dans la scène de la chambre (01:07), deux drapeaux québécois accrochés en rideaux flottent derrière un ventilateur (01:11) et le personnage de Paul St-Pierre Plamondon porte un t-shirt blanc où les lettres « OUI » sont imprimées en bleu à l’intérieur du mot « GRENOUILLE » (« GREN-OUI-LLE »).
 
 > J’ai sacrifié un castor en l’honneur d’un Québec indépendant.
 
@@ -68,7 +68,7 @@ La cavalière dispose un castor (symbole officiel du Canada) au centre d’un au
 
 Fait référence à la déclaration d’août 2026 de Paul St-Pierre Plamondon, qui s’était engagé avant la campagne électorale à ne pas déclencher de référendum tant que Donald Trump serait président des États-Unis (jusqu’en janvier 2029) afin de tenir compte du contexte géopolitique nord-américain.
 
-> Je me disais que peut-être qu’on était mieux d’attendre la fin du mandat de Trump avant de passer à l’action.
+> Bien, justement, par rapport à ça, je me disais que peut-être qu’on était mieux d’attendre la fin du mandat de Trump avant de passer à l’action.
 
 - [Les Affaires — Paul St-Pierre Plamondon ne prévoit pas un référendum tant que Trump est au pouvoir](https://www.lesaffaires.com/secteurs/politique/paul-st-pierre-plamondon-ne-prevoit-pas-un-referendum-tant-que-trump-est-au-pouvoir/) · août 2026
 - [TVA Nouvelles — Pas de référendum avant le départ de Trump : PSPP a écrasé la nouvelle de Churchill Falls](https://www.tvanouvelles.ca/2026/08/18/pas-de-referendum-avant-le-depart-de-trump--pspp-a-ecrase-la-nouvelle-de-churchill-falls-selon-antoine-robitaille) · 18 août 2026
@@ -76,7 +76,7 @@ Fait référence à la déclaration d’août 2026 de Paul St-Pierre Plamondon, 
 ## 01:31 — Affiche du « Oui » du référendum québécois de 1995
 *Domaine : Politique*
 
-Clin d’œil visuel repérable dans la chambre : après avoir calmement lancé « Pas le droit de dire non » puis éclaté d’un rire maniaque, la cavalière brandit une pancarte bleue portant le logo à la marguerite et le slogan « oui, le Québec, mon pays » de la campagne souverainiste du référendum du 30 octobre 1995.
+Clin d’œil visuel repérable dans la chambre : en prononçant calmement « T’as raison. Pas le droit de dire non. » avant d’éclater d’un rire maniaque, la cavalière brandit une pancarte bleue portant le logo à la marguerite et le slogan « oui, le Québec, mon pays » de la campagne souverainiste du référendum du 30 octobre 1995.
 
 > T’as raison. Pas le droit de dire non.
 

@@ -76,7 +76,7 @@ La réplique de Bruno Marchand vise à la fois la carrière antérieure d’Éri
 ## 01:50 — Tendance virale « Aura Battle » / « Aura Farming » (2025-2026)
 *Domaine : Pub & Mème*
 
-En bris d’égalité, Bonhomme Carnaval lance une « aura battle » (incrustée à l’écran en grosses lettres blanches) durant laquelle Bruno Marchand et Éric Duhaime exécutent des gestes théâtraux et des figures de breakdance, avant que la mascotte ne lance : « Oh ! Ça, c’tait *cringe* ! Je pense qu’on vient de perdre les boomers ! ». La séquence renvoie au phénomène Internet *aura farming* et aux « aura battles » réels populaires chez les jeunes en 2025-2026 sur TikTok et dans les places publiques.
+En bris d’égalité, Bonhomme Carnaval lance une « aura battle » (incrustée à l’écran en grosses lettres blanches) durant laquelle Bruno Marchand et Éric Duhaime enchaînent des gestes gênants (jusqu’à une brève figure maladroite au sol de Duhaime) pendant que la foule quitte la salle par malaise, avant que la mascotte ne lance : « Oh ! Ça, c’tait *cringe* ! Je pense qu’on vient de perdre les boomers ! ». La séquence renvoie au phénomène Internet *aura farming* et aux « aura battles » réels populaires chez les jeunes en 2025-2026 sur TikTok et dans les places publiques.
 
 > Pour départager, on switch à une « aura battle » ! Sortez vos « moves » !
 

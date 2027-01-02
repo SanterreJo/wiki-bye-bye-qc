@@ -59,7 +59,7 @@ L’intrigue (« Rubis a la rage », évoquée par Rafi dès 00:22, puis le band
 ## 00:52 — Discours antivaccin, théories sur la 5G et cri « Liberté! »
 *Domaine : Culture pop & Web*
 
-Rafi refuse le vaccin contre la rage en reprenant les arguments récurrents de la désinformation vaccinale (« Je sais pas qu’est-ce qu’il y a dedans », « j’ai peur de la 5G »), avant de sauter par la fenêtre en criant « Liberté! », slogan associé aux mobilisations contre les mesures sanitaires dont le Convoi de la liberté.
+Rafi refuse le vaccin contre la rage en reprenant les arguments récurrents de la désinformation vaccinale (« Je sais pas qu’est-ce qu’il y a dedans », « j’ai peur de la 5G » à 01:03), avant de s’arrêter dans l’encadrement d’une porte ouverte en criant « Liberté! » (01:22) puis de s’enfuir hors champ suivie d’un bruit de vitre brisée, clin d’œil au slogan associé aux mobilisations contre les mesures sanitaires dont le Convoi de la liberté.
 
 > J’ai pas peur des aiguilles, j’ai peur de la 5G. [...] Liberté!
 
@@ -69,7 +69,7 @@ Rafi refuse le vaccin contre la rage en reprenant les arguments récurrents de l
 ## 01:31 — Segments de bricolage des émissions préscolaires
 *Domaine : Télé québécoise*
 
-Après avoir neutralisé Rubis au fusil tranquillisant tandis que la mère ratonne avait attaqué Murielle sur la table d’examen, Cornemuse conclut sur une proposition de bricolage pour la fête des Mères, détournant les capsules éducatives et manuelles typiques des émissions préscolaires de Télé-Québec.
+Après avoir neutralisé Rubis au pistolet tranquillisant (01:17) tandis que la mère ratonne avait attaqué la peluche Murielle sur la table d’examen, Cornemuse conclut en ramassant la dépouille de Murielle avec une proposition de bricolage pour la fête des Mères, détournant les capsules éducatives et manuelles typiques des émissions préscolaires de Télé-Québec.
 
 > Qu’est-ce que je vais faire avec la dépouille? Un bricolage pour la fête des mères? Ah! Bonne idée!
 

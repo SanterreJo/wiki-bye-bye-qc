@@ -6,7 +6,6 @@ duration: 1 min 37 s
 categories:
   - Sport
   - Publicité
-  - Politique
   - Caméos
 infobox:
   Sujets: Publicités de Lane Hutson et Ivan Demidov
@@ -42,21 +41,21 @@ Parodie directe de la publicité automnale 2026 de Billets.ca mettant en vedette
 - [HabsolumentFan — Chest-Bras : Ivan Demidov parle français dans une nouvelle publicité aux côtés de Lane Hutson et Alexandre Carrier](https://www.habsolumentfan.com/canadiens/chestbras-ivan-demidov-parle-francais-dans-une-nouvelle-publicite-aux-cotes-de-lane-hutson-et-alexandre-carrier) · 2026
 - [Le Journal de Montréal — Le phénomène « Chest-Bras »](https://www.journaldemontreal.com/2013/06/04/le-phenomene-chest-bras) · 4 juin 2013
 
-## 00:20 — Parodie d’Olymel (« Produits Olybel ») et publicités locales québécoises
+## 00:20 — Publicités locales québécoises et parodie d’Olymel (« Produits Olybel », 00:56)
 *Domaine : Pub & Mème*
 
-Série de faux messages publicitaires aux slogans basés sur des jeux de mots et une prononciation hésitante du français : « Autocentre Pouliot-Dallaire » (Pouliot-Dallaire Auto), « Frenette Opticien » (prononcé « Optichien »), « Jus Pur Jus », une vapoteuse (« Vapopotte 2000 », « la vapéteuse » aux petits fruits des champs) et « Produits Olybel », dont le logo bleu et rouge pastiche celui de l’entreprise agroalimentaire québécoise Olymel.
+Série de faux messages publicitaires aux slogans basés sur des jeux de mots et une prononciation hésitante du français : « Autocentre Pouliot-Dallaire » (Pouliot-Dallaire Auto), « Frenette Opticien » (prononcé « Optichien »), « Jus Pur Jus », une vapoteuse (« Vapopotte 2000 », « la vapéteuse » aux petits fruits des champs) et « Produits Olybel » (00:56), dont le logo bleu et rouge pastiche celui de l’entreprise agroalimentaire québécoise Olymel.
 
-> Pouliot-Dallaire Auto. Ça la Dallaire d’une bonne auto. [...] Avec les lunettes de Frenette Optichien. [...] C’est le temps d’une dinde !
+> — Pouliot-Dallaire Auto. — Ça la Dallaire d’une bonne auto ? [...] Ah, les lunettes de Frenette Optichien. [...] C’est le temps d’une dinde !
 
 - [Wikipédia — Olymel](https://fr.wikipedia.org/wiki/Olymel)
 
 ## 01:00 — Gags visuels de marques fictives (Chapi-Chapeaux, Ostiguy & Associés, Karine Tougas)
 *Domaine : Pub & Mème*
 
-Plusieurs incrustations visuelles de marques parodiques se succèdent sans être toutes nommées à voix haute : un cadre photo tenu devant le visage de Demidov (« Encadrements Cadotte »), le logo jaune « Chapi-Chapeaux », « Firme comptable Ostiguy & Associés » et « Masques de beauté Karine Tougas ».
+Plusieurs incrustations visuelles de marques parodiques se succèdent sans être nommées à voix haute : un cadre photo tenu devant le visage de Demidov (« Encadrements Cadotte »), le logo jaune « Chapi-Chapeaux », « Firme comptable Ostiguy & Associés » et « Masques de beauté Karine Tougas ».
 
-> Pas juste le tir cadré. Les photos aussi ! [...] Non, c’est le masque qui est de boue. Et c’est le but !
+> Pas juste le tir cadré. Les photos aussi ! [...] — Non, c’est le masque qui est de boue. — Et c’est le but !
 
 - [Radio-Canada — Les publicités avec Lane Hutson et Ivan Demidov, Bye Bye 2026](https://ici.radio-canada.ca/article/culture/segment/2567501/publicites-lane-hutson-ivan-demidov) · 31 décembre 2026
 

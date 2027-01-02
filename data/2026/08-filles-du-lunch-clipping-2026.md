@@ -51,7 +51,7 @@ Renvoie à la controverse d’août 2026 provoquée par des propos de Maripier M
 ## 00:09 — Le « Bananagate » d’Isabelle Huot (« quatre carrés de sucre ») et ses livres de recettes
 *Domaine : Société & Actualité*
 
-Référence directe à la controverse dite du « Bananagate » d’août 2026 à l’émission Les filles du lunch, au cours de laquelle la docteure en nutrition Isabelle Huot avait indiqué qu’une banane équivaut à « quatre carrés de sucre » et jugé que trois bananes par jour (consommation évoquée par Marie-Ève Janvier) étaient « un petit peu trop ». À l’écran, Marie-Ève Janvier apparaît derrière une pile de bananes, et le titre fictif « 50 recettes de verres d’eau » parodie la bibliographie culinaire d’Isabelle Huot.
+Référence directe à la controverse dite du « Bananagate » d’août 2026 à l’émission Les filles du lunch, au cours de laquelle la docteure en nutrition Isabelle Huot avait indiqué qu’une banane équivaut à « quatre carrés de sucre » et jugé que trois bananes par jour (consommation évoquée par Marie-Ève Janvier) étaient « un petit peu trop ». À l’écran, Marie-Ève Janvier apparaît une banane pelée dans chaque main (et deux autres posées devant elle sur la table), et le titre fictif « 50 recettes de verres d’eau » parodie la bibliographie culinaire d’Isabelle Huot.
 
 > — […] J’ai la bouche pleine de trois bananes ! — Isssh... Une banane, ça, c’est quatre carrés de sucre. C’est quasiment une Kit Kat ! […] J’en parle d’ailleurs dans mon livre « 50 recettes de verres d’eau ».
 
@@ -61,7 +61,7 @@ Référence directe à la controverse dite du « Bananagate » d’août 2026 à
 ## 00:48 — Le phénomène du « clipping » radiophonique et les campements d’itinérants
 *Domaine : Culture pop & Web*
 
-Évoque la pratique du « clipping » (publication d’extraits courts hors contexte sur TikTok et Instagram), mise en cause par Maripier Morin en 2026 pour expliquer l’ampleur des controverses liées à l’émission, ainsi que le débat récurrent au Québec sur le démantèlement des campements d’itinérants en hiver.
+Évoque la pratique du « clipping » (nommée à 00:58 : publication d’extraits courts hors contexte sur TikTok et Instagram), mise en cause par Maripier Morin en 2026 pour expliquer l’ampleur des controverses liées à l’émission, ainsi que le débat récurrent au Québec sur le démantèlement des campements d’itinérants en hiver.
 
 > Avec un peu de chance, la gratte va ramasser 2-3 campements d’itinérants ! [...] C’est pas de ma faute ! Janvier, explique-lui que c’est à cause du « clipping » !
 

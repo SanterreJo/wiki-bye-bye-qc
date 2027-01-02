@@ -23,7 +23,7 @@ Anne Dorval incarne Christine Fréchette lors de son discours de concession du 5
 ## 00:00 — Élections générales du 5 octobre 2026 et effondrement de la CAQ (0 siège)
 *Domaine : Politique*
 
-L’habillage télévisuel (« SOIRÉE ÉLECTORALE 2026 », « EN DIRECT | Discours de Christine Fréchette » et compteur fixe « CAQ | 0 ») reproduit le soir du 5 octobre 2026. Passée de 90 députés en 2022 à 0 siège à l’Assemblée nationale (13,35 % des voix), la CAQ a subi une défaite historique ; Christine Fréchette a également perdu sa circonscription de Trois-Rivières et a annoncé sa démission de la chefferie le 6 octobre 2026.
+L’habillage télévisuel (« SOIRÉE ÉLECTORALE 2026 », « EN DIRECT | Discours de Christine Fréchette » et compteur fixe « CAQ | 0 ») reproduit le soir du 5 octobre 2026. Après une longue pause silencieuse où elle boit son verre d’eau avant de prendre la parole à 00:33, Christine Fréchette assume une défaite historique : passée de 90 députés en 2022 à 0 siège à l’Assemblée nationale (13,35 % des voix), la CAQ a été rayée de la carte ; Fréchette a également perdu sa circonscription de Trois-Rivières et a annoncé sa démission de la chefferie le 6 octobre 2026.
 
 > Les Québécois ont parlé. J’assume l’entière responsabilité de la défaite.
 
@@ -44,7 +44,7 @@ Le bandeau rouge défilant au bas de l’écran enchaîne des brèves satiriques
 ## 00:12 — Bandeau déroulant : Simon Jolin-Barrette (Le Magicien d’Oz) et Éric Caire (double facteur)
 *Domaine : Politique*
 
-La suite du bandeau déroulant indique que « Simon Jolin-Barrette rejoindra officiellement le lion et l’épouvantail pour aider Dorothée à rentrer chez elle » (comparaison humoristique à l’Homme de fer-blanc sans cœur du *Magicien d’Oz*) et qu’« après des mois d’efforts, Éric Caire vient finalement de réussir à activer l’authentification à double facteur sur son courriel » (clin d’œil à l’ex-ministre de la Cybersécurité et du Numérique, démissionnaire en février 2025 dans la foulée du fiasco SAAQclic).
+La suite du bandeau déroulant indique que « Simon-Jolin Barrette [sic à l’écran] rejoindra officiellement le lion et l’épouvantail pour aider Dorothée à rentrer chez elle » (comparaison humoristique à l’Homme de fer-blanc sans cœur du *Magicien d’Oz*) et qu’« après des mois d’efforts, Éric Caire vient finalement de réussir à activer l’authentification à double facteur sur son courriel » (clin d’œil à l’ex-ministre de la Cybersécurité et du Numérique, démissionnaire en février 2025 dans la foulée du fiasco SAAQclic).
 
 - [CBC News — Former cybersecurity minister Éric Caire testifies at SAAQclic inquiry](https://www.cbc.ca/news/canada/montreal/saaq-eric-claire-testifies-1.7619413) · 2025
 

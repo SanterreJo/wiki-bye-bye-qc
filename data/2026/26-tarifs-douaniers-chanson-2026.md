@@ -26,7 +26,7 @@ Mark Carney, Mélanie Joly et François-Philippe Champagne chantent la liste des
 ## 00:03 — Tarifs douaniers américains de 50 % et revirements de Donald Trump (2025–2026)
 *Domaine : Politique*
 
-L’annonce initiale de droits de douane de 50 % sur les exportations canadiennes ainsi que la chute finale (« Bon, laissez faire, il vient encore de changer d’idée ») font référence à la guerre commerciale déclenchée par l’administration de Donald Trump en 2025–2026, marquée à l’été 2026 par des droits de 50 % sur des exportations canadiennes et par de fréquents changements de cap de Washington.
+L’annonce initiale de droits de douane de 50 % sur les exportations canadiennes (00:08) ainsi que la chute finale (« Bon, laissez faire, il vient encore de changer d’idée », 01:14) font référence à la guerre commerciale déclenchée par l’administration de Donald Trump en 2025–2026, marquée à l’été 2026 par des droits de 50 % sur des exportations canadiennes et par de fréquents changements de cap de Washington.
 
 > Des frais de douanes de 50 % sur nos exportations euh… vont entrer en vigueur.
 
@@ -62,7 +62,7 @@ Incarné en format miniature par Anne Dorval à côté du lutrin fédéral, Fran
 ## 00:27 — Nomenclature officielle des produits visés par les tarifs douaniers
 *Domaine : Politique*
 
-Les paroles affichées en surimpression reprennent textuellement des libellés techniques issus du Tarif des douanes du Canada et des listes officielles de produits visés par la guerre tarifaire de 2025–2026 : « manteaux, anoraks, coupe-vents », « miel, parfums, bougies, gélatine », « pics, pioches, houes, binettes, râteaux et leurs parties en métaux », « pièces de monnaie n’ayant pas cours légal », « contreplaqué en bois tropical », « diamants industriels, travaillés, mais non montés », « meubles en bois non conçus pour être utilisés dans un véhicule motorisé » et « sourcils synthétiques ».
+Les paroles affichées en surimpression reprennent textuellement des libellés techniques issus du Tarif des douanes du Canada et des listes officielles de produits visés par la guerre tarifaire de 2025–2026 : « Les manteaux, les anoraks, les coupe-vents », « Le miel, les parfums, les bougies, la gélatine », « Les pics, les pioches, les houes, les binettes, les râteaux et leurs parties en métaux », « pièces de monnaie n’ayant pas cours légal », « contreplaqué en bois tropical », « diamants industriels, travaillés, mais non montés », « meubles en bois non conçus pour être utilisés dans un véhicule motorisé » et « sourcils synthétiques » (01:09).
 
 > Les sourcils… (Sourcils…) Synthé… (Synthé…) tiques! tiques! tiques! tiques! tiques!
 

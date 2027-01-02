@@ -8,7 +8,7 @@ categories:
   - Culture web
   - Caméos
 infobox:
-  Parodie: Bellefleur (Crave / Noovo) · Julien Médusa, JNT (Jérémy-Noah Thériault), Marc-André Grondin
+  Parodie: Bellefleur (Crave / Noovo) · Julien Medusa, JNT (Jérémy-Noah Thériault), Marc-André Grondin
 cast:
   - actor: Antoine Bertrand
     actorUrl: https://fr.wikipedia.org/wiki/Antoine_Bertrand
@@ -24,14 +24,14 @@ cast:
     cameo: true
   - actor: Pierre-Yves Roy-Desmarais
     actorUrl: https://fr.wikipedia.org/wiki/Pierre-Yves_Roy-Desmarais
-    role: Julien Médusa (Julien Duguay)
+    role: Julien Medusa (Julien Duguay)
     roleUrl: https://www.journaldemontreal.com/2026/08/10/videos-propos-misogynes-du-bijoutier-medusa-un-party-dinfluenceurs-quebecois-derape-sur-un-bateau-a-miami
   - actor: Sinem Kara
     role: Jérémy-Noah Thériault (JNT)
     roleUrl: https://www.journaldemontreal.com/2026/10/14/les-chretiens-evangeliques-invites-a-tlmep-suscitent-lindignation-de-la-communaute-lgbtq
 ---
 
-Pastiche de la série *Bellefleur* (Crave / Noovo), dont le cercle d’amis bienveillants accueille successivement les influenceurs Julien Médusa et JNT, avec les caméos d’Éric Bruneau et Nicolas Michon.
+Pastiche de la série *Bellefleur* (Crave / Noovo), dont le cercle d’amis bienveillants accueille successivement les influenceurs Julien Medusa et JNT, avec les caméos d’Éric Bruneau et Nicolas Michon.
 
 ## 00:00 — La série Bellefleur et le thème de la masculinité positive
 *Domaine : Télé québécoise*
@@ -43,10 +43,10 @@ Parodie de la comédie dramatique québécoise Bellefleur (diffusée sur Crave e
 - [Bell Média — Bellefleur : une distribution étincelante pour cette série lumineuse](https://www.bellmedia.ca/fr/salle-de-presse/presse/bellefleur-une-distribution-etincelante-pour-cette-serie-lumineuse/)
 - [Le Journal de Montréal — Bellefleur : des modèles d’hommes réalistes, sains et inspirants](https://www.journaldemontreal.com/2023/07/19/bellefleur-des-modeles-dhommes-realistes-sains-et-inspirants) · 19 juillet 2023
 
-## 00:30 — Julien Médusa et la controverse du StreamerFest à Miami (août 2026)
+## 00:30 — Julien Medusa et la controverse du StreamerFest à Miami (août 2026)
 *Domaine : Culture pop & Web*
 
-En août 2026, le bijoutier de Québec et créateur de contenu Julien Duguay (alias Julien Médusa) a organisé à Miami le marathon Twitch StreamerFest. Des propos sexistes tenus en direct à bord d’un yacht loué 180 000 $ US à l’encontre de membres féminins de l’équipage ont déclenché un tollé au Québec et amené plusieurs participants et partenaires à se dissocier de lui.
+En août 2026, le bijoutier de Québec et créateur de contenu Julien Duguay (alias Julien Medusa) a organisé à Miami le marathon Twitch StreamerFest. Des propos sexistes tenus en direct à bord d’un yacht loué 180 000 $ US à l’encontre de membres féminins de l’équipage ont déclenché un tollé au Québec et amené plusieurs participants et partenaires à se dissocier de lui.
 
 > Vous trouvez ça normal vous autres payer 180 000 US pour un « boat » puis les serveuses vous sucent même pas ?
 
@@ -63,10 +63,10 @@ L’acteur Éric Bruneau apparaît en caméo avec un bonnet chauve pour parodier
 
 - [Showbizz.net — Avez-vous reconnu Éric Bruneau dans le Bye Bye 2026 ?](https://showbizz.net/tele/avez-vous-reconnu-eric-bruneau-dans-le-bye-bye-2026) · 1er janvier 2027
 
-## 01:09 — Don promis par Julien Médusa aux mères monoparentales après ses excuses
+## 01:09 — Don promis par Julien Medusa aux mères monoparentales après ses excuses
 *Domaine : Culture pop & Web*
 
-Le 12 août 2026, dans le cadre de ses excuses publiques après la controverse du StreamerFest, Julien Médusa a annoncé vouloir remettre un total de 250 000 $ (soit 10 000 $ à 25 femmes, en visant notamment les mères monoparentales et les victimes de violence conjugale).
+Le 12 août 2026, dans le cadre de ses excuses publiques après la controverse du StreamerFest, Julien Medusa a annoncé vouloir remettre un total de 250 000 $ (soit 10 000 $ à 25 femmes, en visant notamment les mères monoparentales et les victimes de violence conjugale).
 
 > Là, je suis pogné pour m’excuser. Je suis pogné pour donner des 1000 piastres à des mères « momoparentales ».
 

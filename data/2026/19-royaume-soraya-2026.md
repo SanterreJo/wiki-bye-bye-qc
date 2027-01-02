@@ -24,7 +24,7 @@ La mairesse de Montréal Soraya Martinez Ferrada (Sinem Kara) est transposée en
 ## 00:00 — Soraya Martinez Ferrada en Marie-Antoinette dans un Montréal aux cônes orange et pistes cyclables
 *Domaine : Politique*
 
-Présentation de la mairesse de Montréal Soraya Martinez Ferrada (Ensemble Montréal) sous les traits de Marie-Antoinette, coiffée d’une couronne surmontée d’un cône orange, en référence à la citation apocryphe « Qu’ils mangent de la brioche ! » et aux enjeux montréalais récurrents (cônes orange, nids-de-poule et pistes cyclables de l’administration précédente, illustrée par un portrait royal de Valérie Plante au mur).
+Présentation de la mairesse de Montréal Soraya Martinez Ferrada (Ensemble Montréal) sous les traits de Marie-Antoinette, coiffée d’une balise orange enchâssée dans une couronne dorée et surmontée d’une petite couronne, en référence à la citation apocryphe « Qu’ils mangent de la brioche ! » et aux enjeux montréalais récurrents (cônes orange, nids-de-poule et pistes cyclables des administrations précédentes, illustrées par les portraits royaux de Denis Coderre et de Valérie Plante au mur).
 
 > Dans un royaume plein de cônes orange, entouré de nids-de-poule. Un royaume négligé depuis des siècles par des rois maudits obsédés par les pistes cyclables.
 

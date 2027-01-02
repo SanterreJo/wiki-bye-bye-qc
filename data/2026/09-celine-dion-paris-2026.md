@@ -41,7 +41,7 @@ Référence au retour sur scène de Céline Dion à Paris à partir du 12 septem
 ## 00:26 — « Le Monde à Céline » : sacoche, Caesar’s Salad, Château Frontenac et Titanic
 *Domaine : Culture pop & Web*
 
-L’univers intérieur de Céline rassemble plusieurs clins d’œil visuels à sa carrière et à son identité québécoise : une sacoche (qui évoque aussi la sacoche comprise dans les forfaits VIP de sa résidence parisienne), une enseigne « Caesar’s Salad » parodiant le Caesars Palace de Las Vegas où elle a présenté ses résidences, le Château Frontenac, le drapeau du Québec, une pile de crêpes et le paquebot Titanic (en référence à sa chanson « My Heart Will Go On »).
+L’univers intérieur de Céline rassemble plusieurs clins d’œil visuels à sa carrière et à son identité québécoise : une sacoche (qui évoque aussi la sacoche comprise dans les forfaits VIP de sa résidence parisienne), une enseigne « Caesar’s Salad » parodiant le Caesars Palace de Las Vegas où elle a présenté ses résidences, un socle étiqueté « René » portant une main, le paquebot Titanic (en référence à sa chanson « My Heart Will Go On »), ainsi que le Château Frontenac, le drapeau du Québec et une pile de crêpes (01:40).
 
 > On est en dedans du prodigieux et très, très fabuleux monde à Céline... […] C’est pas un monde. C’est plus... Une sacoche.
 
@@ -52,7 +52,7 @@ L’univers intérieur de Céline rassemble plusieurs clins d’œil visuels à 
 
 Renvoie à Madison, le chien que Céline Dion a présenté à ses admirateurs devant son hôtel parisien en 2026, ainsi qu’à la poupée de collection Barbie Signature à l’effigie de Céline Dion lancée par Mattel en 2026 (inspirée de sa robe bleue et du collier du Titanic aux Oscars de 1998).
 
-> Céline, elle a son petit chien... C’est Madison ! Madison Dion ! […] Une Barbie de Céline ! […] Non, la vraie Céline est plus grande. Elle se tient pas toujours sur la pointe des pieds, puis elle est capable de plier ses coudes !
+> Céline, elle a son petit chien... Oui, c’est Madison ! Madison Dion ! […] Une Barbie de Céline ! […] Non, la vraie Céline est plus grande. Elle se tient pas toujours sur la pointe des pieds, puis elle est capable de plier ses coudes !
 
 - [The Beat 92.5 — New Barbie doll honours Céline Dion](https://www.thebeat925.ca/news/808846/new-barbie-dolls-honours-celine-dion) · 2026
 
@@ -78,9 +78,9 @@ Clin d’œil au pianiste et directeur musical québécois Scott Price, collabor
 ## 02:08 — Caméo de Paul Arcand et sa vidéo virale impassible au concert de Paris
 *Domaine : Culture pop & Web*
 
-Caméo de l’animateur et journaliste québécois Paul Arcand, aperçu dès le début dans la foule (00:04–00:06), qui reste parfaitement impassible au milieu des admirateurs survoltés devant l’hôtel puis assis sur une chaise dans « Le Monde à Céline » avant que la finale ne bascule sur un numéro heavy metal (« Metallica ! »). Cette mise en scène reprend directement une vidéo devenue virale en octobre 2026 dans laquelle Paul Arcand apparaissait totalement stoïque dans la foule lors d’un concert de Céline Dion à Paris pendant « The Power of Love ».
+Caméo de l’animateur et journaliste québécois Paul Arcand, aperçu dès le début dans la foule (00:04–00:06), qui reste parfaitement impassible au milieu des admirateurs survoltés devant l’hôtel puis assis sur une chaise dans « Le Monde à Céline » (dès 01:46), avant que la finale ne bascule sur un départ de batterie heavy metal où Céline lui hurle le jeu de mots « Mais t’as dit quoi ? » (calembour sonore sur « Metallica »). Cette mise en scène reprend directement une vidéo devenue virale en octobre 2026 dans laquelle Paul Arcand apparaissait totalement stoïque dans la foule lors d’un concert de Céline Dion à Paris pendant « The Power of Love ».
 
-> C’est Paul ! […] Metallica !
+> C’est Paul ! […] Mais t’as dit quoi ?
 
 - [Wikipédia — Paul Arcand](https://fr.wikipedia.org/wiki/Paul_Arcand)
 - [QUB — Paul Arcand revient sur sa présence virale au concert de Céline Dion : « Ma face ne le dit peut-être pas, mais elle fait tout un show »](https://www.qub.ca/article/paul-arcand-revient-sur-sa-presence-virale-au-concert-de-celine-dion-ma-face-ne-le-dit-peut-etre-pas-mais-elle-fait-tout-un-show-950208535) · Octobre 2026
