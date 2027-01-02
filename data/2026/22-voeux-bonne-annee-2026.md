@@ -9,50 +9,34 @@ categories:
 infobox:
   Format: Montage de vœux (distribution, invités et public)
 cast:
-  - actor: Paul Arcand
-    actorUrl: https://fr.wikipedia.org/wiki/Paul_Arcand
-    role: Lui-même (caméo ouvrant les vœux)
+  - actor: Antoine Bertrand
+    actorUrl: https://fr.wikipedia.org/wiki/Antoine_Bertrand
+    role: Distribution principale (troupe de Bellefleur)
+  - actor: Stéphane Rousseau
+    actorUrl: https://fr.wikipedia.org/wiki/St%C3%A9phane_Rousseau
+    role: Distribution principale (troupe de Bellefleur)
+  - actor: Éric Bruneau
+    role: Invité de l’édition (troupe de Bellefleur)
     cameo: true
-  - actor: 2Frères
-    role: Eux-mêmes / personnages d’un sketch
-    cameo: true
-  - actor: Marc Labrèche
-    actorUrl: https://fr.wikipedia.org/wiki/Marc_Labr%C3%A8che
-    role: Personnage d’imitation de l’édition
-    cameo: true
-  - actor: Pier-Luc Funk
-    actorUrl: https://fr.wikipedia.org/wiki/Pier-Luc_Funk
-    role: Invité de l’édition
+  - actor: Nicolas Michon
+    role: Invité de l’édition (troupe de Bellefleur)
     cameo: true
   - actor: Pierre-Yves Roy-Desmarais
     actorUrl: https://fr.wikipedia.org/wiki/Pierre-Yves_Roy-Desmarais
-    role: Distribution principale (en costume)
-  - actor: Virginie Fortin
-    actorUrl: https://fr.wikipedia.org/wiki/Virginie_Fortin
-    role: Distribution principale (en costume)
-  - actor: Patrick Emmanuel Abellard
-    role: Distribution principale (en costume)
-  - actor: Antoine Bertrand
-    actorUrl: https://fr.wikipedia.org/wiki/Antoine_Bertrand
-    role: Distribution principale (en costume)
-  - actor: Anne Dorval
-    actorUrl: https://fr.wikipedia.org/wiki/Anne_Dorval
-    role: Distribution principale (en costume)
-  - actor: Pierre Brassard
-    actorUrl: https://fr.wikipedia.org/wiki/Pierre_Brassard
-    role: Invité de l’édition
-    cameo: true
-  - actor: Stéphane Rousseau
-    actorUrl: https://fr.wikipedia.org/wiki/St%C3%A9phane_Rousseau
-    role: Distribution principale (dont Mark Carney)
-    roleUrl: https://fr.wikipedia.org/wiki/Mark_Carney
+    role: Distribution principale (Bellefleur, Paul St-Pierre Plamondon et Ivan Demidov)
   - actor: Sinem Kara
     role: Distribution principale (en costume)
-  - actor: Éric Bruneau
-    role: Invité de l’édition
+  - actor: Paul Arcand
+    actorUrl: https://fr.wikipedia.org/wiki/Paul_Arcand
+    role: Lui-même
     cameo: true
-  - actor: Nicolas Michon
-    role: Invité de l’édition
+  - actor: Pier-Luc Funk
+    actorUrl: https://fr.wikipedia.org/wiki/Pier-Luc_Funk
+    role: Lane Hutson
+    cameo: true
+  - actor: Marc Labrèche
+    actorUrl: https://fr.wikipedia.org/wiki/Marc_Labr%C3%A8che
+    role: Céline Dion
     cameo: true
   - actor: Joshua Kutryk
     role: Lui-même, en direct de la Station spatiale internationale
@@ -61,25 +45,25 @@ cast:
 
 Montage traditionnel des vœux de minuit réunissant la distribution, les invités de l’édition et des vidéos du public, jusqu’à l’astronaute Joshua Kutryk à bord de la Station spatiale internationale.
 
-## 00:01 — Caméo de Paul Arcand ouvrant les vœux
+## 00:04 — Caméo de Paul Arcand dans les vœux des artistes
 *Domaine : Télé québécoise*
 
-L’animateur et journaliste Paul Arcand ouvre la séquence dans le décor de sa participation surprise au sketch sur Céline Dion à Paris, clin d’œil à la vidéo virale de l’automne 2026 où il apparaissait impassible dans la foule d’un spectacle de la chanteuse.
+Après l’ouverture par la troupe de *Bellefleur* (00:00), Paul St-Pierre Plamondon criant « Bonne année le Québec! » (00:01) et Sinem Kara (00:03), l’animateur et journaliste Paul Arcand apparaît d’un air pince-sans-rire derrière une barrière métallique — clin d’œil à sa participation au sketch sur Céline Dion à Paris et à la vidéo virale de l’automne 2026 où il restait impassible dans la foule d’un spectacle de la chanteuse.
 
-> Bonne année le Québec!
+> Bonne année.
 
 - [Wikipédia — Paul Arcand](https://fr.wikipedia.org/wiki/Paul_Arcand)
 - [Showbizz.net — Bye Bye 2026 : Un succès vif et protéiné](https://showbizz.net/tele/bye-bye-2026-un-succes-vif-et-proteine) · 1er janvier 2027
 
-## 00:05 — Clin d’œil au français de Mark Carney dans les vœux des artistes
-*Domaine : Politique*
+## 00:05 — Lane Hutson et Ivan Demidov (« C’est "le bon" année! »)
+*Domaine : Sport*
 
-Dans la courte rafale de vœux prononcés par les personnages du [[bye-bye-2026|Bye Bye 2026]], la réplique « C’est “le bon” année » reprend la satire récurrente de la maîtrise du français du premier ministre canadien Mark Carney.
+Dans la rafale de vœux prononcés par les personnages du [[bye-bye-2026|Bye Bye 2026]], Pier-Luc Funk (Lane Hutson) et Pierre-Yves Roy-Desmarais (Ivan Demidov) apparaissent dans le vestiaire du Canadien de Montréal — reprise du sketch sur leurs publicités québécoises — et lancent en chœur « C’est “le bon” année! » dans un français hésitant.
 
-> C’est « le bon » année.
+> C’est « le bon » année!
 
-- [Wikipédia — Mark Carney](https://fr.wikipedia.org/wiki/Mark_Carney)
-- [Wikipédia — 30e conseil des ministres du Canada](https://fr.wikipedia.org/wiki/30e_conseil_des_ministres_du_Canada)
+- [Wikipédia — Lane Hutson](https://fr.wikipedia.org/wiki/Lane_Hutson)
+- [Wikipédia — Ivan Demidov (hockey sur glace)](https://fr.wikipedia.org/wiki/Ivan_Demidov_(hockey_sur_glace))
 
 ## 00:09 — Joshua Kutryk en direct de la Station spatiale internationale
 *Domaine : Société & Actualité*
@@ -97,14 +81,14 @@ Premier extrait citoyen/institutionnel de la séquence, filmé depuis la coupole
 
 Le montage enchaîne des groupes de la francophonie canadienne (Canmore, Banff, Penetanguishene, Nanaimo, Barachois avec le drapeau acadien, Saint-Boniface, Kelowna, Kuujjuaq) ainsi que des voyageurs et groupes à l’étranger (Australie, Alpes françaises, Madère, Écosse, Maroc, Gizeh en Égypte, Malaisie, Tokyo en japonais, Ukraine avec une banderole « 2027 », Tchad, Suisse).
 
-> De la part de tous les Franco-Albertains et Franco-Albertaines à l’aventure.
+> À Canmore, dans les Rocheuses canadiennes. […] De la part de tous les Franco-Albertains et Franco-Albertaines à l’aventure.
 
 - [Radio-Canada — Les vœux de bonne année!, Bye Bye 2026](https://ici.radio-canada.ca/article/culture/segment/2567560/voeux-bonne-annee) · 31 décembre 2026
 
 ## 00:35 — Station arctique d’Eureka au Nunavut (80e parallèle)
 *Domaine : Société & Actualité*
 
-Deux personnes apparaissent devant un avion rouge identifié « EUREKA » au Nunavut. Établie sur l’île d’Ellesmere près du 80e parallèle nord, la station météorologique et scientifique d’Eureka est l’un des postes habités les plus septentrionaux de la planète.
+Deux personnes apparaissent devant un bâtiment (hangar) rouge identifié « EUREKA » au Nunavut. Établie sur l’île d’Ellesmere près du 80e parallèle nord, la station météorologique et scientifique d’Eureka est l’un des postes habités les plus septentrionaux de la planète.
 
 > Du 80e parallèle.
 
@@ -122,18 +106,18 @@ L’extrait identifié « LETTONIE » montre des militaires canadiens devant des
 ## 01:41 — École de technologie supérieure (ÉTS) et milieu scolaire québécois
 *Domaine : Société & Actualité*
 
-La section consacrée à l’éducation présente des élèves de Tadoussac (École Saint-Joseph), de Saguenay (École polyvalente Arvida), de Sorel-Tracy, de Saint-Liboire, de Sainte-Catherine, des élèves en francisation et des étudiants de l’École de technologie supérieure (ÉTS) de Montréal posant autour d’une embarcation d’un club étudiant.
+La section consacrée à l’éducation présente des élèves et membres du personnel scolaire de Tadoussac (École Saint-Joseph), de Saguenay (École polyvalente Arvida), de Sorel-Tracy, de Saint-Liboire, de Sainte-Catherine, des élèves en francisation et des étudiants de l’École de technologie supérieure (ÉTS) de Montréal posant autour d’une embarcation d’un club étudiant.
 
 > De l’École de technologie supérieure.
 
 - [Wikipédia — École de technologie supérieure](https://fr.wikipedia.org/wiki/%C3%89cole_de_technologie_sup%C3%A9rieure)
 
-## 02:20 — Équipe de l’essai clinique COLCOT-T2D à l’Institut de cardiologie de Montréal
+## 02:12 — Équipe de l’essai clinique COLCOT-T2D à l’Institut de cardiologie de Montréal
 *Domaine : Société & Actualité*
 
-Dans la séquence dédiée au personnel de la santé, un groupe de cliniciens et de chercheurs réunis dans le Hall Paul-David de l’Institut de cardiologie de Montréal tient une bannière « COLCOT T2D », grande étude clinique canadienne sur la prévention cardiovasculaire chez les personnes atteintes de diabète de type 2.
+Dans la séquence dédiée au personnel de la santé (suivie notamment par un autre groupe de soignants à Québec à 02:20), des cliniciens et chercheurs réunis dans le Hall Paul-Durocher de l’Institut de cardiologie de Montréal tiennent une bannière « COLCOT T2D », grande étude clinique canadienne sur la prévention cardiovasculaire chez les personnes atteintes de diabète de type 2.
 
-> À tout le personnel de la santé.
+> Nous tenons à vous souhaiter du fond du cœur…
 
 - [Institut de cardiologie de Montréal — Essai clinique COLCOT-T2D](https://colcot-t2d.org/fr/13/essai-clinique)
 
@@ -166,4 +150,3 @@ La réplique « Dans la mine la plus profonde des Amériques » renvoie au compl
 
 - [Radio-Canada — Les vœux de bonne année!, Bye Bye 2026](https://ici.radio-canada.ca/article/culture/segment/2567560/voeux-bonne-annee) · 31 décembre 2026
 - [Wikipédia — Joshua Kutryk](https://fr.wikipedia.org/wiki/Joshua_Kutryk)
-- [Wikipédia — 2Frères](https://fr.wikipedia.org/wiki/2Fr%C3%A8res)

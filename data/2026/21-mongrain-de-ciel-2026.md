@@ -2,6 +2,7 @@
 slug: sketch-mongrain-de-ciel-2026
 title: Mongrain de ciel
 order: 21
+duration: 2 min 19 s
 categories:
   - Télévision
   - Société
@@ -23,10 +24,10 @@ Hommage à Jean-Luc Mongrain, incarné par Anne Dorval dans une déclinaison cé
 
 Hommage au journaliste et animateur québécois Jean-Luc Mongrain, décédé le 11 octobre 2026 à l’âge de 75 ans des suites d’un cancer fulgurant. Le titre « Mongrain de ciel », le décor de studio à enseigne néon et la gestuelle appuient sur la mémoire de son émission d’affaires publiques Mongrain de sel (TVA, 1987–1997) et de ses célèbres coups de gueule éditoriaux.
 
-> Mesdames, Messieurs. J’ai basé ma vie à vous donner mon opinion, et vous m’avez envoyé tellement d’amour depuis que je suis parti que j’ai décidé de vous la donner encore !
+> Mesdames, Messieurs. J’ai passé ma vie à vous donner mon opinion, et vous m’avez envoyé tellement d’amour depuis que je suis parti que j’ai décidé de vous la donner encore !
 
 - [Wikipédia — Jean-Luc Mongrain](https://fr.wikipedia.org/wiki/Jean-Luc_Mongrain)
-- [Radio-Canada — Les coulisses de Mongrain de ciel avec Anne Dorval, Bye Bye 2026](https://ici.radio-canada.ca/article/culture/segment/2567566/anne-dorval-jean-luc-mongrain) · 31 décembre 2026
+- [Radio-Canada — Anne Dorval parle avec émotion de Jean-Luc Mongrain (Les coulisses du Bye Bye 2026)](https://ici.radio-canada.ca/article/culture/segment/2567566/anne-dorval-jean-luc-mongrain) · 31 décembre 2026
 
 ## 00:17 — Victoire de Montréal championne de la Coupe Walter 2026 et écart salarial avec Lane Hutson
 *Domaine : Sport*
@@ -58,7 +59,7 @@ En mai 2026, la Victoire de Montréal a remporté sa première Coupe Walter (et 
 
 Affaire médiatisée en décembre 2026 concernant Louise Mathieu, une femme de 91 ans atteinte de la maladie d’Alzheimer résidant au CHSLD Marguerite-Rocheleau à Saint-Hubert (Longueuil). À son congé de l’Hôpital Charles-Le Moyne, une erreur d’inscription d’adresse l’a fait conduire à environ 400 km de là, au CHSLD Villa Maria de Saint-Alexandre-de-Kamouraska, avant un retour le jour même (800 km aller-retour). Elle est décédée environ une semaine plus tard.
 
-> C’est ce qui est arrivé à une pauvre dame qui s’est faite transportée par erreur à Kamouraska au lieu de Longueuil !
+> C’est ce qui est arrivé à une pauvre dame qui s’est fait transporter par erreur à Kamouraska au lieu de Longueuil !
 
 - [CTV News Montreal — An elderly woman died after being transferred to a facility 5 hours away by mistake; Quebec health minister called it deeply regrettable](https://www.ctvnews.ca/montreal/health/article/an-elderly-woman-died-after-being-transferred-to-a-facility-5-hours-away-by-mistake-quebec-health-minister-called-it-deeply-regrettable/) · décembre 2026
 - [98,5 FM — Système de santé : « Je ne pensais pas qu’une erreur comme ça pouvait arriver »](https://www.985fm.ca/audio/819555/systeme-de-sante-je-ne-pensais-pas-qu-une-erreur-comme-ca-pouvait-arriver) · décembre 2026
@@ -76,5 +77,5 @@ Référence à la réaction publique de la ministre québécoise de la Santé, d
 ## Liens
 
 - [Radio-Canada — Mongrain de ciel, Bye Bye 2026](https://ici.radio-canada.ca/article/culture/segment/2567559/jean-luc-mongrain-ciel) · 31 décembre 2026
-- [Radio-Canada — Dans les coulisses de Mongrain de ciel avec Anne Dorval, Bye Bye 2026](https://ici.radio-canada.ca/article/culture/segment/2567566/anne-dorval-jean-luc-mongrain) · 31 décembre 2026
+- [Radio-Canada — Anne Dorval parle avec émotion de Jean-Luc Mongrain (Les coulisses du Bye Bye 2026)](https://ici.radio-canada.ca/article/culture/segment/2567566/anne-dorval-jean-luc-mongrain) · 31 décembre 2026
 - [Le Journal de Montréal — Cinq moments marquants du Bye Bye 2026](https://www.journaldemontreal.com/2027/01/01/cinq-moments-marquants-du-bye-bye-2026) · 1er janvier 2027

@@ -5,6 +5,7 @@ order: 12
 duration: 1 min 36 s
 categories:
   - Politique
+  - Caméos
 infobox:
   Sujets: "Élections générales québécoises de 2026 (CAQ : 0 siège)"
 cast:
@@ -14,6 +15,7 @@ cast:
     roleUrl: https://fr.wikipedia.org/wiki/Christine_Fr%C3%A9chette
   - actor: Kim Lévesque-Lizotte
     role: Geneviève Guilbault (flûtiste)
+    cameo: true
 ---
 
 Anne Dorval incarne Christine Fréchette lors de son discours de concession du 5 octobre 2026 après le zéro siège de la CAQ, accompagnée de Geneviève Guilbault à la flûte à bec et d’un bandeau déroulant sur les anciens ministres.

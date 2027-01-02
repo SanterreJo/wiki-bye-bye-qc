@@ -53,7 +53,7 @@ Renvoie à la controverse d’août 2026 provoquée par des propos de Maripier M
 
 Référence directe à la controverse dite du « Bananagate » d’août 2026 à l’émission Les filles du lunch, au cours de laquelle la docteure en nutrition Isabelle Huot avait indiqué qu’une banane équivaut à « quatre carrés de sucre » et jugé que trois bananes par jour (consommation évoquée par Marie-Ève Janvier) étaient « un petit peu trop ». À l’écran, Marie-Ève Janvier apparaît derrière une pile de bananes, et le titre fictif « 50 recettes de verres d’eau » parodie la bibliographie culinaire d’Isabelle Huot.
 
-> J’ai la bouche pleine de trois bananes !, Isssh... Une banane, ça, c’est quatre carrés de sucre. C’est quasiment une Kit Kat ! [...] J’en parle d’ailleurs dans mon livre « 50 recettes de verres d’eau ».
+> — […] J’ai la bouche pleine de trois bananes ! — Isssh... Une banane, ça, c’est quatre carrés de sucre. C’est quasiment une Kit Kat ! […] J’en parle d’ailleurs dans mon livre « 50 recettes de verres d’eau ».
 
 - [24 heures — Culture des diètes : Isabelle Huot accusée de démoniser les bananes](https://www.24heures.ca/2026/08/25/culture-des-dietes--isabelle-huot-accusee-de-demoniser-les-bananes) · 25 août 2026
 - [Wikipédia — Isabelle Huot](https://fr.wikipedia.org/wiki/Isabelle_Huot)

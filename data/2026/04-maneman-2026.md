@@ -21,7 +21,7 @@ cast:
     role: Quatrième cofondateur de Manemade
 ---
 
-Parodie des publicités télé et web de la marque montréalaise de sous-vêtements masculins Manmade, rebaptisée *Manemade*.
+Parodie des publicités télé et web de la marque montréalaise de sous-vêtements masculins Manmade, rebaptisée *Manemade* à l’écran (et intitulée *Maneman* sur le site de Radio-Canada).
 
 ## 00:00 — Publicités de la marque montréalaise Manmade et ses quatre cofondateurs
 *Domaine : Pub & Mème*
@@ -45,7 +45,7 @@ Pastiche les arguments phares de la marque : l’absence de pincement (illustré
 ## 00:46 — Séquence des « irritations, démangeaisons et mauvaises odeurs »
 *Domaine : Pub & Mème*
 
-Détourne la structure récurrente des réclames Manmade énumérant les désagréments des sous-vêtements ordinaires, ponctuée à l’écran de cartons rouges (« IRRITATIONS », « DÉMANGEAISONS », « MAUVAISES ODEURS »), dont une scène montrant un homme se frottant contre une voiture stationnée.
+Détourne la structure récurrente des réclames Manmade énumérant les désagréments des sous-vêtements ordinaires, ponctuée à l’écran de textes rouges en surimpression (« IRRITATIONS », « DÉMANGEAISONS », « MAUVAISES ODEURS »), dont une scène montrant le quatrième cofondateur se grattant frénétiquement l’entrejambe à côté d’une voiture stationnée.
 
 > Vous n’êtes-vous pas tanné que vos bobettes créent des irritations, des démangeaisons ou des « mauvais » odeurs?
 
@@ -53,4 +53,4 @@ Détourne la structure récurrente des réclames Manmade énumérant les désagr
 
 ## Liens
 
-- [Radio-Canada — Extrait officiel, Maneman](https://ici.radio-canada.ca/article/culture/segment/2567500/manmade-maneman-bobettes) · 31 décembre 2026
+- [Radio-Canada — Maneman, Bye Bye 2026](https://ici.radio-canada.ca/article/culture/segment/2567500/manmade-maneman-bobettes) · 31 décembre 2026

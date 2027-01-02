@@ -35,7 +35,7 @@ La scène d’ouverture dans une classe de petite enfance montre une éducatrice
 ## 00:05 — Les Canadiens de Montréal (« Habs »), le logo CH et le chant « Olé, Olé, Olé »
 *Domaine : Sport*
 
-Le mot-valise « Hij’Habs » combine *hijab* et *Habs* (surnom des Canadiens de Montréal). Le voile arbore les couleurs bleu-blanc-rouge et l’écusson CH de la « Sainte-Flanelle », également portés par tous les enfants de la classe. Le slogan chanté (« Inch’Allah ! Inch’Allah ! Inch’Allah ! Les Canadiens sont là ! ») parodie le chant de partisans « Olé, Olé, Olé », conclu par l’écran-titre « 1 RELIGION ACCEPTABLE, LE HOCKEY ».
+Le mot-valise « Hij’Habs » combine *hijab* et *Habs* (surnom des Canadiens de Montréal). Le voile arbore les couleurs bleu-blanc-rouge et l’écusson CH de la « Sainte-Flanelle », également portés par tous les enfants de la classe. Le slogan chanté (« Inch’Allah ! Inch’Allah ! Inch’Allah ! Les Canadiens sont là ! ») parodie le chant de partisans « Olé, Olé, Olé », conclu par les surimpressions successives « 1 RELIGION ACCEPTABLE » puis « LE HOCKEY » (00:20–00:23).
 
 > Parce qu’au Québec, il n’y a qu’une religion acceptable : le hockey !
 
@@ -44,7 +44,7 @@ Le mot-valise « Hij’Habs » combine *hijab* et *Habs* (surnom des Canadiens d
 ## 00:05 — Codes visuels de l’infopublicité télévisée
 *Domaine : Pub & Mème*
 
-La mise en scène reprend les procédés habituels du téléachat : passage du noir et blanc (problème) à la couleur vive (solution), fond tricolore animé pour révéler le nom du produit, symbole d’interdiction rouge sur « CONGÉDIEMENTS » et slogans surimprimés en lettres capitales.
+La mise en scène reprend les procédés habituels du téléachat : bref volet de transition en noir et blanc (00:06) avant le retour à la couleur vive sur fond tricolore pour la solution, fond tricolore animé pour révéler le nom du produit, symbole d’interdiction rouge sur « CONGÉDIEMENTS » et slogans surimprimés en lettres capitales.
 
 - [Radio-Canada — Hij’Habs, Bye Bye 2026](https://ici.radio-canada.ca/article/culture/segment/2567549/hij-habs) · 31 décembre 2026
 

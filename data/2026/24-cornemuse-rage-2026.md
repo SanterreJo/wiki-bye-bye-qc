@@ -28,16 +28,26 @@ Parodie de l’émission jeunesse *Cornemuse* abordant la recrudescence de la ra
 ## 00:01 — L’émission jeunesse Cornemuse (Télé-Québec) et ses personnages
 *Domaine : Télé québécoise*
 
-Le sketch reproduit le logo ovale jaune de Cornemuse (avec le sous-titre « Rubis a la rage »), le décor peint de la clinique vétérinaire, les maquillages animaliers, l’adresse directe à la caméra ainsi que les sous-titres pédagogiques syllabés à l’écran. Les personnages reprennent Cornemuse (originellement Danielle Proulx), Rafi (Valérie Blais) et sa mère Rubis (Dominique Pétin).
+Le sketch reproduit le logo ovale jaune de Cornemuse (avec le sous-titre « Rubis a la rage »), le décor peint de la clinique vétérinaire, les maquillages animaliers, l’adresse directe à la caméra ainsi que les mots-clés pédagogiques affichés en jaune à l’écran. Les personnages reprennent Cornemuse (originellement Danielle Proulx), Rafi (Valérie Blais) et sa mère Rubis (Dominique Pétin).
 
 > Tu te demandes à qui je parle? Un petit peu à toi, un petit peu à moi-même.
 
 - [Wikipédia — Cornemuse (série télévisée)](https://fr.wikipedia.org/wiki/Cornemuse_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e))
 
-## 00:22 — Recrudescence de la rage du raton laveur au Québec (2024–2026)
+## 00:34 — Médiatisation de la périménopause au Québec
 *Domaine : Société & Actualité*
 
-L’intrigue (« Rubis a la rage », bandeau à l’écran « La rage du raton » et tentative de vaccination de Rafi) fait référence au retour du variant de la rage du raton laveur en Montérégie, en Estrie et au Centre-du-Québec depuis décembre 2024, ayant déclenché en 2025 et 2026 de vastes campagnes gouvernementales d’appâts vaccinaux et de capture-vaccination-relâcher.
+Devant les bouffées de chaleur, frissons et picotements de Rubis, Cornemuse diagnostique d’abord « la périménopause » et fait répéter par syllabes le mot affiché en jaune à l’écran (« PÉRIMÉNOPAUSE »). Le gag renvoie à la forte présence médiatique de la périménopause et de la ménopause dans l’espace public québécois, notamment à la suite de la série documentaire Loto-Méno de Véronique Cloutier.
+
+> Rafi, je crois que je sais ce que ta maman a! La périménopause. Dis-le avec moi. Péri-méno...
+
+- [Wikipédia — Ménopause](https://fr.wikipedia.org/wiki/M%C3%A9nopause)
+- [Radio-Canada — Loto-Méno : Véro s’interroge sur la loterie de la ménopause](https://presse.radio-canada.ca/internet/10854/loto-meno-vero-s-interroge-sur-la-loterie-de-la-menopause/)
+
+## 00:47 — Recrudescence de la rage du raton laveur au Québec (2024–2026)
+*Domaine : Société & Actualité*
+
+L’intrigue (« Rubis a la rage », évoquée par Rafi dès 00:22, puis le bandeau à l’écran « La rage du raton » et la tentative de vaccination à 00:47) fait référence au retour du variant de la rage du raton laveur en Montérégie, en Estrie et au Centre-du-Québec depuis décembre 2024, ayant déclenché en 2025 et 2026 de vastes campagnes gouvernementales d’appâts vaccinaux et de capture-vaccination-relâcher.
 
 > On dirait que Rubis a la rage du raton. Allez, Rafi. Je dois te vacciner.
 
@@ -45,16 +55,6 @@ L’intrigue (« Rubis a la rage », bandeau à l’écran « La rage du raton �
 - [Wikipédia — Rage (maladie)](https://fr.wikipedia.org/wiki/Rage_(maladie))
 - [Gouvernement du Québec — Opération de vaccination des animaux sauvages : le ministère poursuit la lutte contre la rage du raton laveur au Québec](https://www.newswire.ca/news-releases/operation-de-vaccination-des-animaux-sauvages-en-estrie-en-monteregie-au-centre-du-quebec-et-dans-les-parcs-de-la-region-de-montreal-le-ministere-poursuit-la-lutte-contre-la-rage-du-raton-laveur-au-quebec-872712307.html) · 2026
 - [La Terre de chez nous — La lutte contre la rage du raton laveur s’intensifie](https://www.laterre.ca/technique/sante-animale/la-lutte-contre-la-rage-du-raton-laveur-sintensifie/) · 2026
-
-## 00:34 — Médiatisation de la périménopause au Québec
-*Domaine : Société & Actualité*
-
-Devant les bouffées de chaleur, frissons et picotements de Rubis, Cornemuse diagnostique d’abord « la périménopause » et fait épeler le mot affiché en jaune à l’écran (« PÉRIMÉNOPAUSE »). Le gag renvoie à la forte présence médiatique de la périménopause et de la ménopause dans l’espace public québécois, notamment à la suite de la série documentaire Loto-Méno de Véronique Cloutier.
-
-> Rafi, je crois que je sais ce que ta maman a! La périménopause. Dis-le avec moi. Péri-méno...
-
-- [Wikipédia — Ménopause](https://fr.wikipedia.org/wiki/M%C3%A9nopause)
-- [Radio-Canada — Loto-Méno : Véro s’interroge sur la loterie de la ménopause](https://presse.radio-canada.ca/internet/10854/loto-meno-vero-s-interroge-sur-la-loterie-de-la-menopause/)
 
 ## 00:52 — Discours antivaccin, théories sur la 5G et cri « Liberté! »
 *Domaine : Culture pop & Web*

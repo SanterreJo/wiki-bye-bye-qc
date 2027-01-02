@@ -2,6 +2,7 @@
 slug: sketch-deepfake-vero-2026
 title: "Deepfake : la revanche de Véro"
 order: 20
+duration: 1 min 06 s
 categories:
   - Société
   - Télévision
@@ -13,6 +14,7 @@ cast:
     actorUrl: https://fr.wikipedia.org/wiki/Antoine_Bertrand
     role: David, créateur de deepfakes
   - actor: Véronique Cloutier
+    actorUrl: https://fr.wikipedia.org/wiki/V%C3%A9ronique_Cloutier
     role: Elle-même
     roleUrl: https://fr.wikipedia.org/wiki/V%C3%A9ronique_Cloutier
     cameo: true
@@ -33,12 +35,12 @@ En novembre 2026, une enquête publiée par La Presse a révélé l’existence 
 - [L’Écho de Laval — Un comité d’experts se penchera sur la question des hypertrucages malveillants](https://www.lechodelaval.ca/actualites/societe/686306/un-comite-d-experts-se-penchera-sur-la-question-des-hypertrucages-malveillants) · novembre 2026
 - [98,5 FM — Hypertrucages pornographiques : « une agression numérique », Marie-Claude Savard](https://www.985fm.ca/audio/817413/hypertrucages-pornographiques-une-agression-numerique-marie-claude-savard) · novembre 2026
 
-## 00:20 — L’émission radio Véronique et les Fantastiques et l’humoriste Neev
+## 00:18 — L’émission radio Véronique et les Fantastiques et l’humoriste Neev
 *Domaine : Télé québécoise*
 
 Référence à l’émission de retour à la maison Véronique et les Fantastiques diffusée sur le réseau Rouge FM, animée par Véronique Cloutier et entourée d’une équipe de collaborateurs (« les Fantastiques ») comprenant notamment l’humoriste Neev.
 
-> T’as jamais utilisé l’intelligence artificielle pour faire des montages de moi dans des orgies avec toutes mes Fantastiques ?, Non pas toutes ! J’ai pas mis Neev !
+> — T’as jamais utilisé l’intelligence artificielle pour faire des montages de moi dans des orgies avec toutes mes Fantastiques ? — Non, pas toutes ! J’ai pas mis Neev !
 
 - [Rouge FM — Véronique et les Fantastiques, Page officielle](https://www.rougefm.ca/montreal/emissions/veronique-et-les-fantastiques/)
 - [Wikipédia — Véronique Cloutier](https://fr.wikipedia.org/wiki/V%C3%A9ronique_Cloutier)

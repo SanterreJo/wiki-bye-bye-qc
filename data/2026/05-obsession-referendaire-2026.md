@@ -24,12 +24,12 @@ cast:
 
 Fausse bande-annonce d’horreur inspirée du film *Obsession* mettant en scène Paul St-Pierre Plamondon aux prises avec une cavalière fanatique d’un référendum, jusqu’à la chute sur la « vague rouge » de Nada Boumeftah.
 
-## 00:06 — Bande-annonce du film d’horreur « Obsession » (Curry Barker)
+## 00:00 — Bande-annonce du film d’horreur « Obsession » (Curry Barker)
 *Domaine : Cinéma & Musique*
 
 Reprend plan par plan la prémisse et le montage de la bande-annonce du film d’horreur psychologique Obsession de Curry Barker (présenté au TIFF 2025 et sorti au cinéma au printemps 2026) : retour de rendez-vous en voiture, bris d’un objet à vœu en bois (« One Wish Willow »), carton-titre « OBSESSION » complété en « OBSESSION RÉFÉRENDAIRE », obsession nocturne de la partenaire et appel téléphonique cherchant à annuler le souhait par un contre-vœu.
 
-> Voici « Obsession... référendaire »., Je souhaite qu’elle veuille un référendum plus que tout au monde.
+> — Voici « Obsession... référendaire ». […] — Je souhaite qu’elle veuille un référendum plus que tout au monde.
 
 - [Wikipédia — Obsession (film, 2025)](https://fr.wikipedia.org/wiki/Obsession_(film,_2025))
 - [Horreur Québec — Le souhait tourne au cauchemar dans Obsession (bande-annonce)](https://horreur.quebec/le-souhait-tourne-au-cauchemar-dans-obsession-bande-annonce/) · 2026
@@ -39,7 +39,7 @@ Reprend plan par plan la prémisse et le montage de la bande-annonce du film d�
 
 Dès le carton d’ouverture (« avec PAUL ST-PIERRE PLAMONDON »), le chef du Parti québécois, devenu premier ministre d’un gouvernement minoritaire à la suite des élections générales du 5 octobre 2026, est mis en scène autour de sa promesse d’organiser un référendum sur l’indépendance du Québec dans un premier mandat.
 
-> Tu veux qu’on aille chez nous puis que... on réfléchisse à l’avenir du Québec?
+> Tu veux pas qu’on aille chez nous puis que... on réfléchisse à l’avenir du Québec?
 
 - [Wikipédia — Paul St-Pierre Plamondon](https://fr.wikipedia.org/wiki/Paul_St-Pierre_Plamondon)
 - [Wikipédia — Gouvernement St-Pierre Plamondon](https://fr.wikipedia.org/wiki/Gouvernement_St-Pierre_Plamondon)
@@ -61,7 +61,7 @@ La cavalière dispose un castor (symbole officiel du Canada) au centre d’un au
 
 > J’ai sacrifié un castor en l’honneur d’un Québec indépendant.
 
-- [Radio-Canada — Extrait officiel, Obsession référendaire](https://ici.radio-canada.ca/article/culture/segment/2567502/obsession-referendaire) · 31 décembre 2026
+- [Radio-Canada — Obsession référendaire, Bye Bye 2026](https://ici.radio-canada.ca/article/culture/segment/2567502/obsession-referendaire) · 31 décembre 2026
 
 ## 01:19 — Engagement de ne pas tenir de référendum pendant le mandat de Donald Trump
 *Domaine : Politique*
@@ -76,7 +76,7 @@ Fait référence à la déclaration d’août 2026 de Paul St-Pierre Plamondon, 
 ## 01:31 — Affiche du « Oui » du référendum québécois de 1995
 *Domaine : Politique*
 
-Clin d’œil visuel repérable dans la chambre : en criant « Pas le droit de dire non », la cavalière brandit une pancarte bleue portant le logo à la marguerite et le slogan « oui, Le Québec, mon pays » de la campagne souverainiste du référendum du 30 octobre 1995.
+Clin d’œil visuel repérable dans la chambre : après avoir calmement lancé « Pas le droit de dire non » puis éclaté d’un rire maniaque, la cavalière brandit une pancarte bleue portant le logo à la marguerite et le slogan « oui, le Québec, mon pays » de la campagne souverainiste du référendum du 30 octobre 1995.
 
 > T’as raison. Pas le droit de dire non.
 
@@ -85,9 +85,9 @@ Clin d’œil visuel repérable dans la chambre : en criant « Pas le droit de d
 ## 01:39 — Coiffure emblématique de René Lévesque
 *Domaine : Politique*
 
-La cavalière enfile une calotte dégarnie et ramène une longue mèche sur le côté pour imiter la coiffure célèbre de René Lévesque (1922–1987), fondateur du Parti québécois et premier ministre du Québec de 1976 à 1985.
+La cavalière s’arrache une touffe de cheveux sur le dessus du crâne et ramène une longue mèche sur le côté pour imiter la coiffure célèbre de René Lévesque (1922–1987), fondateur du Parti québécois et premier ministre du Québec de 1976 à 1985.
 
-> Regarde, je peux me peigner comme René Lévesque.
+> Garde, je peux me peigner comme René Lévesque.
 
 - [Wikipédia — René Lévesque](https://fr.wikipedia.org/wiki/Ren%C3%A9_L%C3%A9vesque)
 
@@ -96,7 +96,7 @@ La cavalière enfile une calotte dégarnie et ramène une longue mèche sur le c
 
 Au téléphone pour tenter d’annuler son vœu, Paul St-Pierre Plamondon demande s’il est possible de le faire « avec l’argent ou le vote ethnique », allusion directe à la phrase prononcée par le premier ministre Jacques Parizeau le soir du référendum du 30 octobre 1995 (« par l’argent puis des votes ethniques, essentiellement »), qui a précédé sa démission le lendemain.
 
-> Est-ce que c’est possible d’annuler un vœu?, Non., Même pas avec... l’argent ou le vote ethnique?
+> — Est-ce que c’est possible d’annuler un vœu? — Non. — Même pas avec... l’argent ou le vote ethnique?
 
 - [Wikipédia — L’argent et les votes ethniques](https://fr.wikipedia.org/wiki/L%27argent_et_les_votes_ethniques)
 
@@ -113,4 +113,4 @@ Au téléphone pour tenter d’annuler son vœu, Paul St-Pierre Plamondon demand
 
 ## Liens
 
-- [Radio-Canada — Extrait officiel, Obsession référendaire](https://ici.radio-canada.ca/article/culture/segment/2567502/obsession-referendaire) · 31 décembre 2026
+- [Radio-Canada — Obsession référendaire, Bye Bye 2026](https://ici.radio-canada.ca/article/culture/segment/2567502/obsession-referendaire) · 31 décembre 2026

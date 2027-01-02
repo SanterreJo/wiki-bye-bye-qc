@@ -2,6 +2,7 @@
 slug: sketch-publicite-recyclage-2026
 title: Publicité de recyclage
 order: 16
+duration: 47 s
 categories:
   - Publicité
   - Société

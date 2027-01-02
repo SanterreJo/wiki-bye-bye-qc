@@ -6,6 +6,7 @@ duration: 2 min 23 s
 categories:
   - Musique
   - Politique
+  - Caméos
 infobox:
   Sujets: Canada à l’Eurovision 2027, chefferie de la CAQ, Angine de Poitrine à l’ADISQ 2026
 cast:
@@ -15,6 +16,7 @@ cast:
   - actor: Pierre Brassard
     actorUrl: https://fr.wikipedia.org/wiki/Pierre_Brassard
     role: Jean Leloup
+    cameo: true
   - actor: Antoine Bertrand
     actorUrl: https://fr.wikipedia.org/wiki/Antoine_Bertrand
     role: Bernard Drainville
@@ -44,7 +46,7 @@ Renvoie à la sélection officielle, annoncée en décembre 2026 par CBC/Radio-C
 
 Le bandeau « Auteur-compositeur-interprète ressuscité » renvoie aux multiples retraits et retours artistiques de Jean Leloup (né en Algérie, d’où l’allusion à son séjour pieds nus) ainsi qu’à son actualité de 2026 marquée par le spectacle hommage « Paradis Perdus » du Cirque du Soleil à Trois-Rivières et le concert soulignant les 30 ans de l’album « Le Dôme » aux Francos de Montréal.
 
-> L’autre jour, j’étais en Algérie, j’avais des pieds nus, je grattais ma guitare, j’enregistrais des sons de chiens errants [...] un appel de mon gérant de banque, qui me dit : « Ça serait peut-être bonne idée que tu reviennes sur la mappe. »
+> L’autre jour, j’étais en Algérie, j’avais les pieds nus, je grattais ma guitare, j’enregistrais des sons de chiens errants [...] un appel de mon gérant de banque, qui me dit : « Ça serait peut-être bonne idée que tu reviennes sur la mappe. »
 
 - [Wikipédia — Jean Leloup](https://fr.wikipedia.org/wiki/Jean_Leloup)
 - [Amphithéâtre Cogeco — Une troisième supplémentaire pour l’hommage du Cirque du Soleil à Jean Leloup](https://www.amphitheatrecogeco.com/en/news/une-troisieme-supplementaire-pour-l-hommage-du-cirque-du-soleil-a-jean-leloup) · 2026
@@ -55,7 +57,7 @@ Le bandeau « Auteur-compositeur-interprète ressuscité » renvoie aux multiple
 
 Le bandeau « Candidat défait » renvoie à la défaite de Bernard Drainville contre Christine Fréchette lors de la course à la direction de la Coalition avenir Québec le 12 avril 2026. Sa prestation hors rythme d’« Opium » (pièce d’ouverture de l’album « Les insomniaques s’amusent » de Daniel Bélanger, 1992) fait écho à ses interprétations chantées publiques très commentées (« Toune d’automne » en 2023 et « Gens du pays » en juin 2026), tandis que le Tamagotchi évoque par contraste son rôle d’ancien ministre de l’Éducation ayant encadré les écrans dans les écoles.
 
-> Pourquoi ne pas chanter l’intégralité des « Insomniaques s’amusent » off beat avec mon Tamagotchi ? ♪ La terre pivote / Et autour d’elle / Les âmes flânent ♪
+> Pourquoi ne pas chanter l’intégralité des « Insomniaques s’amusent » off beat avec mon Tamagotchi ? […] ♪ La terre pivote / Et autour d’elle / Les âmes flânent ♪
 
 - [Wikipédia — Bernard Drainville](https://fr.wikipedia.org/wiki/Bernard_Drainville)
 - [Wikipédia — Course à la direction de la Coalition avenir Québec de 2026](https://fr.wikipedia.org/wiki/Course_%C3%A0_la_direction_de_la_Coalition_avenir_Qu%C3%A9bec_de_2026)

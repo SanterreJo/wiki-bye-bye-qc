@@ -64,7 +64,7 @@ Incarné en format miniature par Anne Dorval à côté du lutrin fédéral, Fran
 
 Les paroles affichées en surimpression reprennent textuellement des libellés techniques issus du Tarif des douanes du Canada et des listes officielles de produits visés par la guerre tarifaire de 2025–2026 : « manteaux, anoraks, coupe-vents », « miel, parfums, bougies, gélatine », « pics, pioches, houes, binettes, râteaux et leurs parties en métaux », « pièces de monnaie n’ayant pas cours légal », « contreplaqué en bois tropical », « diamants industriels, travaillés, mais non montés », « meubles en bois non conçus pour être utilisés dans un véhicule motorisé » et « sourcils synthétiques ».
 
-> Les sourcils… Synthé… tiques! tiques! tiques! tiques!
+> Les sourcils… (Sourcils…) Synthé… (Synthé…) tiques! tiques! tiques! tiques! tiques!
 
 - [Agence des services frontaliers du Canada — Tarif des douanes 2026, Table des matières](https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/tblmod-fra.html) · 2026
 - [Noovo Info — Ottawa présentera les détails de sa réponse tarifaire](https://www.noovo.info/nouvelles/politique/article/ottawa-presentera-les-details-de-sa-reponse-tarifaire-mardi/) · 2026

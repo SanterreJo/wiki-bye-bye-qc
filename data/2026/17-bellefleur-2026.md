@@ -2,9 +2,11 @@
 slug: sketch-bellefleur-2026
 title: Bellefleur, la série bienveillante
 order: 17
+duration: 2 min 20 s
 categories:
   - Télévision
   - Culture web
+  - Caméos
 infobox:
   Parodie: Bellefleur (Crave / Noovo) · Julien Médusa, JNT (Jérémy-Noah Thériault), Marc-André Grondin
 cast:

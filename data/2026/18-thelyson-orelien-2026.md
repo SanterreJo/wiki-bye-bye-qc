@@ -2,6 +2,7 @@
 slug: sketch-thelyson-orelien-2026
 title: Thélyson Orélien en conférence de presse
 order: 18
+duration: 1 min 11 s
 categories:
   - Société
   - Culture web
@@ -30,7 +31,7 @@ L’écrivain Thélyson Orélien (Patrick Emmanuel Abellard) répond aux accusat
 - [Noovo Info — C’était ça ou mourir et IA : les Éditions du Boréal coupent les ponts avec Thélyson Orélien](https://www.noovo.info/nouvelles/art-et-culture/article/cetait-ca-ou-mourir-et-ia-les-editions-du-boreal-coupent-les-ponts-avec-thelyson-orelien/) · octobre 2026
 - [RCI — L’écrivain Thélyson Orélien reconnaît les plagiats mais réfute les accusations d’IA](https://rci.fm/deuxiles/infos/Culture/Lecrivain-Thelyson-Orelien-reconnait-les-plagiats-mais-refute-les-accusations) · octobre 2026
 
-## 00:30 — Conférence de presse de Geneviève Jeanson sur l’EPO (2003)
+## 00:24 — Conférence de presse de Geneviève Jeanson sur l’EPO (2003)
 *Domaine : Sport*
 
 Reprise quasi textuelle de la déclaration télévisée de la cycliste québécoise Geneviève Jeanson en novembre 2003, lorsqu’elle niait toute consommation d’érythropoïétine (EPO) avant d’avouer en 2007 à l’émission Enquête de Radio-Canada s’être dopée depuis l’âge de 16 ans.
@@ -68,7 +69,7 @@ Réplique marquante prononcée par le candidat Kaled lors de la saison 2013 d’
 - [Noovo Moi — « J’ai pas bougé » : Cintia de Sa revient sur ce moment culte d’OD](https://www.noovomoi.ca/en-vedette/dans-vos-ecrans/article/jai-pas-bouge-cintia-de-sa-revient-sur-ce-moment-culte-dod/)
 - [Le Journal de Montréal — Occupation Double en Espagne : Kaled vide son sac](https://www.journaldemontreal.com/2013/10/16/occupation-double-en-espagne-kaled-vide-son-sac) · 16 octobre 2013
 
-## 01:02 — Mème « Excepté / Sauf une fois au chalet »
+## 00:56 — Mème « Excepté / Sauf une fois au chalet »
 *Domaine : Pub & Mème*
 
 Formule issue d’un reportage télévisé judiciaire québécois de la fin des années 2000 (procès de Philippe Hamelin), devenue un mème francophone popularisé en 2013 par l’émission web What The Cut? d’Antoine Daniel et utilisée pour parodier une dénégation immédiatement contredite par une exception.

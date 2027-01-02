@@ -7,6 +7,7 @@ categories:
   - Cinéma
   - Télévision
   - Publicité
+  - Caméos
 infobox:
   Parodie: L’Odyssée (Christopher Nolan, 2026)
   Sujets: Placement de produit de Qualinet dans *Alertes* (TVA)
@@ -34,7 +35,7 @@ L’entreprise fictive « Kalinet » s’incruste par placement de produit dans 
 ## 00:01 — Le film L’Odyssée (The Odyssey) de Christopher Nolan (juillet 2026)
 *Domaine : Cinéma & Musique*
 
-Le sketch parodie le péplum L’Odyssée, écrit et réalisé par Christopher Nolan et sorti en juillet 2026 (avec Matt Damon en Ulysse et Anne Hathaway en Pénélope). On y retrouve la scène d’Ulysse attaché au mât de son navire, Pénélope à son métier à tisser ainsi qu’un faux making-of mettant en scène Christopher Nolan (Julien Corriveau), le clap affichant « CHRISTOPHER NOLAN » et la date « 2026 11 30 ».
+Le sketch parodie le péplum L’Odyssée, écrit et réalisé par Christopher Nolan et sorti en juillet 2026 (avec Matt Damon en Ulysse et Anne Hathaway en Pénélope). On y retrouve la scène d’Ulysse attaché au mât de son navire, Pénélope à son métier à tisser ainsi qu’un faux making-of mettant en scène Christopher Nolan (Julien Corriveau), le clap affichant « CHRISTOPHER NOLAN!? » et la date « 2026 11 30 ».
 
 > Je trouve que le lien entre Kalinet et l’Odyssée d’Ulysse est tout à fait naturel.
 
@@ -45,7 +46,7 @@ Le sketch parodie le péplum L’Odyssée, écrit et réalisé par Christopher N
 ## 00:46 — Placement de produit de Qualinet dans la série Alertes à TVA
 *Domaine : Télé québécoise*
 
-Le carton d’ouverture « TVA présente L’ODYSSÉE » et la réplique explicite de Christopher Nolan sur l’intégration de la marque dans *Alertes* à TVA renvoient au placement de produit de l’entreprise de nettoyage après sinistre Qualinet dans la dramatique policière *Alertes*, largement commenté sur les réseaux sociaux en novembre 2026 au moment où *La facture* (Radio-Canada) consacrait une enquête aux pratiques de l’entreprise.
+Le carton d’ouverture « TéVéA présente L’ODYSSÉE » et la réplique explicite de Christopher Nolan sur l’intégration de la marque dans *Alertes* à TVA renvoient au placement de produit de l’entreprise de nettoyage après sinistre Qualinet dans la dramatique policière *Alertes*, largement commenté sur les réseaux sociaux en novembre 2026 au moment où *La facture* (Radio-Canada) consacrait une enquête aux pratiques de l’entreprise.
 
 > Lorsque j’ai vu l’émission « Alertes » à TéVéA, j’ai adoré l’intégration de la marque Kalinet.
 
@@ -67,7 +68,7 @@ Le gag visuel du logo « Kalinet » tissé en fil rouge sur le métier à tisser
 
 Les dialogues d’Armand et de Pénélope énumèrent les services promus dans les campagnes publicitaires québécoises de Qualinet (dégâts d’eau sur un bateau non étanche, conduits d’aération remplis de moisissures et d’acariens, nettoyage résidentiel) et le logo rouge « Kalinet » apparaît tissé directement dans la toile de Pénélope.
 
-> Les conduits d’aération doivent être remplis de moisissures et d’acariens…, Heureusement que nous offrons le service de nettoyage résidentiel chez Kalinet, oh ma reine!
+> — Les conduits d’aération doivent être remplis de moisissures et d’acariens… — Oh non! Heureusement que nous offrons le service de nettoyage résidentiel chez Kalinet, oh ma reine!
 
 - [Qualinet — Site officiel de Qualinet](https://qualinet.ca/)
 

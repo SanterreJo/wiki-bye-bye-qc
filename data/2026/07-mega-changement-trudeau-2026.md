@@ -21,7 +21,7 @@ cast:
     role: Sophie Grégoire
 ---
 
-Parodie de l’émission *Méchant changement* (Crave) où Mathieu Dufour orchestre la métamorphose de Justin Trudeau après son départ de la politique, jusqu’à sa relation médiatisée avec Katy Perry.
+Parodie de l’émission *Méchant changement* (Crave) où Mathieu Dufour redécore la chambre de Justin Trudeau, devenu un « nouvel ado » obsédé par Katy Perry après son départ de la politique.
 
 ## 00:01 — Retour de l’émission Méchant changement sur Crave avec Mathieu Dufour
 *Domaine : Télé québécoise*
@@ -46,9 +46,9 @@ Référence au mème viral « 6-7 » (issu du morceau « Doot Doot (6 7) » du r
 ## 00:23 — Relation médiatisée entre Justin Trudeau et Katy Perry
 *Domaine : Culture pop & Web*
 
-Renvoie à la relation amoureuse fortement médiatisée entre l’ancien premier ministre du Canada Justin Trudeau (qui a quitté ses fonctions en 2025) et la chanteuse américaine Katy Perry à compter de l’été 2025 et tout au long de 2026 (apparitions à Montréal, en Californie, à Paris, à Davos et lors d’événements sportifs majeurs). L’affiche « KATY PERRY » est visible au mur de la chambre rénovée avec le sous-titre « Vois-tu ceci Katy ? ».
+Renvoie à la relation amoureuse fortement médiatisée entre l’ancien premier ministre du Canada Justin Trudeau (qui a quitté ses fonctions en 2025) et la chanteuse américaine Katy Perry à compter de l’été 2025 et tout au long de 2026 (apparitions à Montréal, en Californie, à Paris, à Davos et lors d’événements sportifs majeurs). Une affiche « KATY PERRY / LIVE IN CONCERT » est visible au mur de la chambre rénovée, et Justin Trudeau saute sur son lit en criant en anglais « Can you see this, Katy?! » (sous-titré à l’écran « Vois-tu ceci Katy? »).
 
-> Je veux des posters de Katy Perry puis des crottes de fromage. [...] Lui « backstage » au Super Bowl avec des vedettes.
+> — Je veux des posters de Katy Perry puis des crottes de fromage. […] — Lui « backstage » au Super Bowl avec des vedettes.
 
 - [Wikipédia — Justin Trudeau](https://fr.wikipedia.org/wiki/Justin_Trudeau)
 - [Wikipédia — Katy Perry](https://fr.wikipedia.org/wiki/Katy_Perry)
@@ -60,7 +60,7 @@ Renvoie à la relation amoureuse fortement médiatisée entre l’ancien premier
 
 Fait référence aux prises de parole publiques et au livre de croissance personnelle « Entre nous » de Sophie Grégoire (axés sur la résilience, le pardon et la gratitude après sa séparation), à son retour à Montréal en juillet 2026 après seize ans à Ottawa, ainsi qu’aux séjours au chalet familial à Saint-Donat dans Lanaudière.
 
-> Namaste. Je t’aime. Je te pardonne. Je me pardonne, je te me pardonne. [...] Moi, je suis dans la gratitude, « right » ? [...] Moi, j’apprends le fusain, à mon chalet de Saint-Donat.
+> Namaste. […] Je t’aime. Je te pardonne. Je me pardonne, je te me pardonne. […] Moi, je suis dans la gratitude, « right » ? […] Moi, j’apprends le fusain, à mon chalet de Saint-Donat.
 
 - [Wikipédia — Sophie Grégoire](https://fr.wikipedia.org/wiki/Sophie_Gr%C3%A9goire)
 - [Le Journal de Montréal — Après 16 ans, Sophie Grégoire Trudeau revient vivre à Montréal pour amorcer un nouveau départ](https://www.journaldemontreal.com/2026/07/02/apres-16-ans-sophie-gregoire-trudeau-revient-vivre-a-montreal-pour-amorcer-un-nouveau-depart-1) · 2 juillet 2026

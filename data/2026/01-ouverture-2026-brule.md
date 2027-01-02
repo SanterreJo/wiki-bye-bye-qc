@@ -61,9 +61,9 @@ Fait référence aux mobilisations du milieu culturel québécois (notamment l�
 ## 00:46 — Film « François.e » avec Louis Morissette maquillé
 *Domaine : Cinéma & Musique*
 
-Renvoie à la comédie satirique québécoise François.e (réalisée par Jean-François Asselin et sortie à l’été 2026), dans laquelle Louis Morissette joue un scénariste quinquagénaire qui se fait passer pour une autrice transgenre afin d’obtenir du financement. Visuellement, un danseur brandit l’affiche encadrée du film montrant Louis Morissette maquillé, suivie d’un plan d’un homme âgé dans un fauteuil déclarant qu’il a haï le film sans jamais aller le voir, référence aux réactions virulentes sur les réseaux sociaux avant même la sortie en salles.
+Renvoie à la comédie satirique québécoise François.e (réalisée par Jean-François Asselin et sortie à l’été 2026), dans laquelle Louis Morissette joue un scénariste quinquagénaire qui se fait passer pour une autrice transgenre afin d’obtenir du financement. Visuellement, le chanteur brandit l’affiche encadrée du film montrant Louis Morissette maquillé, suivie d’un plan d’un homme âgé dans un fauteuil déclarant qu’il a haï le film sans jamais aller le voir, référence aux réactions virulentes sur les réseaux sociaux avant même la sortie en salles.
 
-> Mais les boomers, ce qui les a le plus choqués / C’est de voir Louis Morissette maquillé, J’ai tellement haï ce film-là que j’irai jamais le voir!
+> — Mais les boomers, ce qui les a le plus choqués / C’est de voir Louis Morissette maquillé — J’ai tellement haï ce film-là que j’irai jamais le voir!
 
 - [Wikipédia — François.e](https://fr.wikipedia.org/wiki/Fran%C3%A7ois.e)
 - [Wikipédia — Louis Morissette](https://fr.wikipedia.org/wiki/Louis_Morissette)
@@ -72,7 +72,7 @@ Renvoie à la comédie satirique québécoise François.e (réalisée par Jean-F
 ## 01:04 — Céline Dion devant son hôtel à Paris et ses fils
 *Domaine : Culture pop & Web*
 
-Fait allusion au retour sur scène de Céline Dion à Paris à l’automne 2026 (résidence à Paris La Défense Arena), période durant laquelle ses saluts quotidiens devant l’hôtel Le Royal Monceau et ses apparitions avec ses trois fils (René-Charles, Eddy et Nelson) ont abondamment circulé dans les médias. À l’écran, une figure en lunettes noires et gants blancs salue depuis la camionnette blanche, puis un écran géant montre deux jeunes hommes barbus à l’apparence vieillie.
+Fait allusion au retour sur scène de Céline Dion à Paris à l’automne 2026 (résidence à Paris La Défense Arena), période durant laquelle ses saluts quotidiens devant l’hôtel Le Royal Monceau et ses apparitions avec ses trois fils (René-Charles, Eddy et Nelson) ont abondamment circulé dans les médias. À l’écran, un écran géant montre deux jeunes hommes aux cheveux longs (dont un barbu) à l’évocation de ses fils.
 
 > C’est le fun, Céline a l’air de bien aller / Je l’ai vue devant son hôtel / Je sais pas comment ça a pu arriver / Mais ses fils sont rendus plus vieux qu’elle
 
@@ -84,7 +84,7 @@ Fait allusion au retour sur scène de Céline Dion à Paris à l’automne 2026 
 
 Lors des élections générales québécoises du 5 octobre 2026, la Coalition avenir Québec (CAQ), au pouvoir depuis 2018 sous François Legault, a perdu la totalité de ses sièges à l’Assemblée nationale (0 député élu, 13,35 % des voix). Le numéro illustre cette perte d’emploi collective en entourant le chanteur de danseurs en complets-cravates.
 
-> 73 députés de la CAQ qui ont perdu leur emploi / Je les ai engagés comme danseurs, hé
+> 73 députés de la CAQ qui ont perdu leur emploi / Mais inquiétez-vous pas, je leur ai fait une faveur, hé / Je les ai engagés comme danseurs, hé
 
 - [Wikipédia — Élections générales québécoises de 2026](https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_qu%C3%A9b%C3%A9coises_de_2026)
 - [Wikipédia — Coalition avenir Québec](https://fr.wikipedia.org/wiki/Coalition_avenir_Qu%C3%A9bec)
@@ -96,7 +96,7 @@ Lors des élections générales québécoises du 5 octobre 2026, la Coalition av
 
 Un personnage incarnant Charles Milliard, chef du Parti libéral du Québec depuis février 2026 et chef de l’opposition officielle depuis octobre 2026, appuie ses mains contre une fenêtre de la maisonnette et se fait demander « t’es qui, toi ? ». Le gag renvoie aux commentaires médiatiques de 2026 sur sa notoriété encore en construction et son image publique jugée discrète.
 
-> Ah! Là, vous allez rire de moi j’imagine, là!, Euh... t’es qui, toi?, Charles Milliard!
+> — Ah! Là, vous allez rire de moi j’imagine, là! — Euh... t’es qui, toi? — Charles Milliard!
 
 - [Wikipédia — Charles Milliard](https://fr.wikipedia.org/wiki/Charles_Milliard)
 - [Noovo Info — « On m’a déjà dit que j’étais plate » : Charles Milliard commente la « vague rouge » de Nada Boumeftah](https://www.noovo.info/nouvelles/politique/elections-quebec/article/on-ma-deja-dit-que-jetais-plate-charles-milliard-commente-la-vague-rouge-de-nada-boumeftah/) · octobre 2026
@@ -107,7 +107,7 @@ Un personnage incarnant Charles Milliard, chef du Parti libéral du Québec depu
 
 Sur la caisse de la camionnette, une créature masquée vêtue d’un costume noir à pois blancs et franges jaunes manipule les boutons d’une table de mixage. Il s’agit d’un clin d’œil au duo rock expérimental saguenéen Angine de Poitrine (Khn et Klek de Poitrine), qui a connu une ascension internationale en 2026. Les mentions des « pitons » (équipement et pédales d’effets) et du « hotdog » reprennent l’univers absurde et les produits dérivés (« tohogd ») du groupe.
 
-> Ah! Klouk! Klouk de Poitrine! J’ai dit : on touche pas aux pitons! C’est non! T’auras pas ton hotdog!
+> Ah! Klouk! Klouk de Poitrine! Qu’est-ce que j’ai dit? J’ai dit : on touche pas aux pitons! C’est non! T’auras pas ton hotdog!
 
 - [Wikipédia — Angine de Poitrine (groupe)](https://fr.wikipedia.org/wiki/Angine_de_Poitrine_(groupe))
 - [CBC Music — How Angine de Poitrine conquered rock music in 2026](https://www.cbc.ca/music/angine-de-poitrine-conquered-rock-music-in-2026-9.7453769) · 2026
@@ -120,7 +120,7 @@ Sur la caisse de la camionnette, une créature masquée vêtue d’un costume no
 
 Entouré de drapeaux des provinces canadiennes (détournant le défilé des drapeaux des Amériques de Bad Bunny) et d’un personnage en uniforme royal, le chanteur prête serment au roi Charles III avant de déclarer l’émission commencée. Référence au rebondissement judiciaire de novembre 2026 : le 23 novembre, la Cour supérieure du Québec a invalidé la loi de 2022 rendant le serment au roi facultatif, avant que la Cour d’appel ne suspende ce jugement le 30 novembre, la veille de la rentrée parlementaire.
 
-> Je prendrai pas de chance. Je prête serment d’allégeance à Sa Majesté le roi Charles III et déclare ce Bye Bye commencé!
+> Hé! Prendrai pas de chance. Je prête serment d’allégeance à Sa Majesté le roi Charles III et déclare ce Bye Bye commencé!
 
 - [Wikipédia — Serment d’allégeance au roi des élus au Québec](https://fr.wikipedia.org/wiki/Serment_d%27all%C3%A9geance_au_roi_des_%C3%A9lus_au_Qu%C3%A9bec)
 - [Gouvernement du Québec — Le premier ministre du Québec réagit au jugement de la Cour supérieure sur le serment au roi](https://www.quebec.ca/nouvelles/actualites/details/le-premier-ministre-du-quebec-reagit-au-jugement-de-la-cour-superieure-sur-le-serment-au-roi-73136) · 23 novembre 2026
@@ -128,5 +128,5 @@ Entouré de drapeaux des provinces canadiennes (détournant le défilé des drap
 
 ## Liens
 
-- [Radio-Canada — Extrait officiel, La chanson d’ouverture du Bye Bye : 2026, tu m’as brûlé](https://ici.radio-canada.ca/article/culture/segment/2567478/ouverture-bye-bye-2026-brule) · 31 décembre 2026
+- [Radio-Canada — La chanson d’ouverture du Bye Bye : 2026, tu m’as brûlé, Bye Bye 2026](https://ici.radio-canada.ca/article/culture/segment/2567478/ouverture-bye-bye-2026-brule) · 31 décembre 2026
 - [Le Journal de Montréal — Cinq moments marquants du Bye Bye 2026](https://www.journaldemontreal.com/2027/01/01/cinq-moments-marquants-du-bye-bye-2026) · 1er janvier 2027

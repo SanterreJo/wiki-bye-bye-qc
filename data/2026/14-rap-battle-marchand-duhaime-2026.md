@@ -5,12 +5,14 @@ order: 14
 duration: 2 min 16 s
 categories:
   - Politique
+  - Caméos
 infobox:
   Personnalités: Bruno Marchand, Éric Duhaime, Bonhomme Carnaval
   Sujets: Tramway de Québec, troisième lien et percée du PCQ (2026)
 cast:
   - actor: Arnaud Soly
     role: Bruno Marchand (« B-March », alias « MC Tramway »)
+    cameo: true
   - actor: Pierre-Yves Roy-Desmarais
     actorUrl: https://fr.wikipedia.org/wiki/Pierre-Yves_Roy-Desmarais
     role: Éric Duhaime (« Lil Pick-Up », alias « The Last Gay »)
@@ -36,7 +38,7 @@ L’ouverture affiche une carte électorale stylisée de Québec, Lévis et l’
 ## 00:09 — Bonhomme Carnaval en maître de cérémonie hip-hop (« 418 »)
 *Domaine : Culture pop & Web*
 
-La mascotte officielle du Carnaval de Québec arbitre l’affrontement dans un accoutrement inspiré des *rap battles* : chaîne en or munie d’un médaillon « Q » couronné, ceinture « QC » et tatouage facial « 418 » (l’indicatif téléphonique historique de la région de Québec).
+La mascotte officielle du Carnaval de Québec arbitre l’affrontement dans un accoutrement inspiré des *rap battles* : chaîne en or munie d’un médaillon « QC » couronné, ceinture « QC » et tatouage facial « 418 » (l’indicatif téléphonique historique de la région de Québec).
 
 > Êtes-vous prêts à déterminer le vrai roi du 418 ?
 
@@ -51,10 +53,10 @@ Entouré de figurants portant des casques de vélo et présenté sous les surnom
 
 - [Le Journal de Québec — Tramway : Marchand réplique à Duhaime et à sa « tribu »](https://www.journaldequebec.com/2026/10/07/tramway-marchand-replique-a-duhaime-et-a-sa-tribu) · 7 octobre 2026
 
-## 00:29 — Éric Duhaime : « Lil Pick-Up », « The Last Gay », baisse de taxes, troisième lien et « Mon char, mon choix »
+## 00:29 — Éric Duhaime : « Lil Pick-Up », « The Last Gay », baisse de taxes et troisième lien
 *Domaine : Politique*
 
-Introduit comme « Lil Pick-Up, a.k.a. The Last Gay » (clin d’œil à son statut de chef conservateur ouvertement homosexuel) et soutenu par un clan de figurants en casquettes rouges et manteaux d’hiver, Éric Duhaime reprend ses chevaux de bataille : baisses de taxes, opposition aux pistes cyclables et au tramway, promesse d’un pont entre Québec et Lévis (troisième lien) et défense de l’automobile (« Mon char, mon choix », retourné par Marchand en « Mon corps, mon doigt »).
+Introduit comme « Lil Pick-Up, a.k.a. The Last Gay » (clin d’œil à son statut de chef conservateur ouvertement homosexuel) et soutenu par un clan de figurants portant notamment des tuques (« VA CHIER MARCHAND »), une veste sans manches rouge, des casquettes et un chapeau de cowboy, Éric Duhaime reprend ses chevaux de bataille : baisses de taxes, opposition aux pistes cyclables et au tramway, et promesse d’un pont entre Québec et Lévis (troisième lien), tandis que Bruno Marchand reprendra et détournera plus tard le slogan « Mon char, mon choix » en « Mon corps, mon doigt » (01:20).
 
 > Éric Duhaime, a.k.a. Lil Pick-Up, a.k.a. The Last Gay ! Si t’es avec moi, lève les mains puis baisse tes taxes !
 
